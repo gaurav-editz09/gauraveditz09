@@ -2,7 +2,7 @@
 <html lang="en" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
     <title>GAURAVEDITZ09 | 3D Creative & Web Studio</title>
     <meta name="description" content="Portfolio of Gaurav Sinha (GAURAVEDITZ09) - Certified Web Developer, Graphic Designer and Voiceover Services based in Purnea, Bihar.">
     
@@ -74,8 +74,8 @@
                         heading: ['Outfit', 'sans-serif'],
                     },
                     boxShadow: {
-                        'neon-gold': '0 0 45px rgba(212, 175, 55, 0.35)',
-                        '3d-ultra': '0 30px 60px -15px rgba(0, 0, 0, 0.98), 0 0 30px rgba(212, 175, 55, 0.18)'
+                        'neon-gold': '0 0 30px rgba(212, 175, 55, 0.3)',
+                        '3d-ultra': '0 20px 45px -12px rgba(0, 0, 0, 0.95), 0 0 22px rgba(212, 175, 55, 0.16)'
                     }
                 }
             }
@@ -83,6 +83,11 @@
     </script>
 
     <style>
+        html, body {
+            max-width: 100%;
+            overflow-x: clip;
+        }
+
         ::-webkit-scrollbar { width: 4px; height: 4px; }
         ::-webkit-scrollbar-track { background: #040406; }
         ::-webkit-scrollbar-thumb { background: linear-gradient(180deg, #fef08a, #9a7612); border-radius: 2px; }
@@ -104,17 +109,17 @@
         }
 
         .perspective-container {
-            perspective: 1400px;
+            perspective: 1200px;
         }
 
         /* Ultra 3D Holographic Glass Card */
         .glass-3d {
-            background: linear-gradient(145deg, rgba(22, 22, 32, 0.78) 0%, rgba(8, 8, 12, 0.9) 100%);
-            backdrop-filter: blur(18px);
-            -webkit-backdrop-filter: blur(18px);
+            background: linear-gradient(145deg, rgba(22, 22, 32, 0.82) 0%, rgba(8, 8, 12, 0.92) 100%);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
             border: 1px solid rgba(212, 175, 55, 0.24);
-            border-top: 1px solid rgba(254, 240, 138, 0.45);
-            border-left: 1px solid rgba(254, 240, 138, 0.24);
+            border-top: 1px solid rgba(254, 240, 138, 0.42);
+            border-left: 1px solid rgba(254, 240, 138, 0.22);
             transform-style: preserve-3d;
             position: relative;
             overflow: hidden;
@@ -139,14 +144,20 @@
             left: 185%;
         }
         .glass-3d:hover {
-            border-color: rgba(253, 224, 71, 0.75);
-            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.95), 0 0 40px rgba(212, 175, 55, 0.3);
+            border-color: rgba(253, 224, 71, 0.72);
+            box-shadow: 0 22px 45px rgba(0, 0, 0, 0.92), 0 0 32px rgba(212, 175, 55, 0.25);
         }
 
-        /* 3D Extruded Inner Layers */
-        .pop-3d-high { transform: translateZ(35px); }
-        .pop-3d { transform: translateZ(22px); }
-        .pop-3d-subtle { transform: translateZ(12px); }
+        /* 3D Extruded Inner Layers (Balanced for mobile & desktop) */
+        .pop-3d-high { transform: translateZ(16px); }
+        .pop-3d { transform: translateZ(12px); }
+        .pop-3d-subtle { transform: translateZ(8px); }
+
+        @media (min-width: 768px) {
+            .pop-3d-high { transform: translateZ(35px); }
+            .pop-3d { transform: translateZ(22px); }
+            .pop-3d-subtle { transform: translateZ(12px); }
+        }
 
         /* 3D Extruded Metallic Gold Text */
         .gold-3d-title {
@@ -155,7 +166,7 @@
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             animation: shine-text 3.5s linear infinite;
-            filter: drop-shadow(0 4px 0 rgba(154, 118, 18, 0.45)) drop-shadow(0 12px 24px rgba(0, 0, 0, 0.9));
+            filter: drop-shadow(0 3px 0 rgba(154, 118, 18, 0.45)) drop-shadow(0 10px 20px rgba(0, 0, 0, 0.9));
         }
         @keyframes shine-text {
             to { background-position: 200% center; }
@@ -164,21 +175,21 @@
         /* 3D Physical Tactile Button */
         .gold-button-3d {
             background: linear-gradient(135deg, #fef08a 0%, #d4af37 50%, #9a7612 100%);
-            box-shadow: 0 6px 0 #6e5209, 0 15px 30px rgba(212, 175, 55, 0.45);
+            box-shadow: 0 5px 0 #6e5209, 0 12px 24px rgba(212, 175, 55, 0.38);
             transition: all 0.15s ease;
         }
         .gold-button-3d:active {
-            transform: translateY(5px);
-            box-shadow: 0 1px 0 #6e5209, 0 6px 15px rgba(212, 175, 55, 0.3);
+            transform: translateY(4px);
+            box-shadow: 0 1px 0 #6e5209, 0 6px 14px rgba(212, 175, 55, 0.25);
         }
 
         /* 3D Levitation Animation */
         @keyframes levitate-3d {
-            0%, 100% { transform: translateY(0px) rotateX(0deg) rotateY(0deg); }
-            50% { transform: translateY(-10px) rotateX(4deg) rotateY(-3deg); }
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-7px); }
         }
         .levitate {
-            animation: levitate-3d 5s ease-in-out infinite;
+            animation: levitate-3d 4.5s ease-in-out infinite;
         }
 
         @keyframes pulse-glow {
@@ -190,7 +201,7 @@
         }
     </style>
 </head>
-<body class="bg-cyber-950 text-slate-100 font-sans antialiased selection:bg-gold-500 selection:text-black overflow-x-hidden relative">
+<body class="bg-cyber-950 text-slate-100 font-sans antialiased selection:bg-gold-500 selection:text-black relative">
 
     <!-- Scroll Progress Indicator -->
     <div id="scroll-progress"></div>
@@ -208,80 +219,80 @@
     <div class="fixed inset-0 bg-radial from-transparent via-cyber-950/35 to-cyber-950/90 pointer-events-none z-0"></div>
 
     <!-- Back to Top Button -->
-    <button id="back-to-top" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="fixed bottom-20 right-5 z-50 w-11 h-11 rounded-full glass-3d text-gold-400 hidden items-center justify-center text-sm shadow-3d-ultra active:scale-90 transition-all" aria-label="Back to top">
+    <button id="back-to-top" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="fixed bottom-20 right-4 sm:right-6 z-50 w-10 h-10 sm:w-11 sm:h-11 rounded-full glass-3d text-gold-400 hidden items-center justify-center text-sm shadow-3d-ultra active:scale-90 transition-all" aria-label="Back to top">
         <i class="fa-solid fa-arrow-up"></i>
     </button>
 
     <!-- Floating WhatsApp Button -->
-    <a href="https://wa.me/919122744923?text=Hi%20Gaurav,%20I%20want%20to%20discuss%20a%20project." target="_blank" class="fixed bottom-5 right-5 z-50 w-13 h-13 p-3.5 rounded-full bg-gradient-to-tr from-emerald-600 to-emerald-400 text-white flex items-center justify-center text-2xl shadow-[0_0_25px_rgba(16,185,129,0.6)] transition-transform active:scale-90" aria-label="WhatsApp">
+    <a href="https://wa.me/919122744923?text=Hi%20Gaurav,%20I%20want%20to%20discuss%20a%20project." target="_blank" class="fixed bottom-4 right-4 sm:bottom-5 sm:right-6 z-50 w-12 h-12 sm:w-13 sm:h-13 rounded-full bg-gradient-to-tr from-emerald-600 to-emerald-400 text-white flex items-center justify-center text-xl sm:text-2xl shadow-[0_0_25px_rgba(16,185,129,0.55)] transition-transform active:scale-90" aria-label="WhatsApp">
         <i class="fa-brands fa-whatsapp"></i>
     </a>
 
     <!-- Mobile-First Floating Glass Header -->
-    <header class="fixed top-3 left-3 right-3 z-50 max-w-7xl mx-auto" data-aos="fade-down" data-aos-duration="800">
-        <div class="glass-3d rounded-2xl px-4 h-14 flex items-center justify-between shadow-3d-ultra">
+    <header class="fixed top-2.5 sm:top-3 left-3 right-3 z-50 max-w-7xl mx-auto" data-aos="fade-down" data-aos-duration="700">
+        <div class="glass-3d rounded-2xl px-3.5 sm:px-5 h-13 sm:h-14 flex items-center justify-between shadow-3d-ultra">
             <!-- Logo & Live Status -->
-            <a href="#" class="flex items-center gap-2.5">
-                <img src="logo.png" alt="Logo" class="h-7 w-auto object-contain drop-shadow-[0_0_10px_rgba(212,175,55,0.6)]" onerror="this.onerror=null; this.src='https://placehold.co/90x28/0c0c10/d4af37?text=GE09';">
-                <div class="flex items-center gap-1.5 bg-emerald-500/10 border border-emerald-500/30 px-2.5 py-0.5 rounded-full">
+            <a href="#" class="flex items-center gap-2 sm:gap-2.5 min-w-0">
+                <img src="logo.png" alt="Logo" class="h-6 sm:h-7 w-auto object-contain drop-shadow-[0_0_10px_rgba(212,175,55,0.6)]" onerror="this.onerror=null; this.src='https://placehold.co/90x28/0c0c10/d4af37?text=GE09';">
+                <div class="flex items-center gap-1.5 bg-emerald-500/10 border border-emerald-500/30 px-2 py-0.5 rounded-full shrink-0">
                     <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 badge-pulse"></span>
                     <span class="text-[9px] font-bold text-emerald-400 uppercase tracking-wider">Online</span>
                 </div>
             </a>
 
             <!-- Quick Actions -->
-            <div class="flex items-center gap-2">
-                <a href="#contact" class="px-4 py-1.5 rounded-xl bg-gradient-to-r from-gold-300 via-gold-500 to-gold-600 text-cyber-950 font-black text-[11px] uppercase tracking-wider shadow-neon-gold active:scale-95 transition-transform">Contact</a>
+            <div class="flex items-center gap-2 shrink-0">
+                <a href="#contact" class="px-3.5 sm:px-4 py-1.5 rounded-xl bg-gradient-to-r from-gold-300 via-gold-500 to-gold-600 text-cyber-950 font-black text-[11px] uppercase tracking-wider shadow-neon-gold active:scale-95 transition-transform">Contact</a>
             </div>
         </div>
     </header>
 
-    <!-- 3D Hero Section -->
-    <section class="relative min-h-[82vh] flex items-center justify-center pt-28 pb-10 px-4 text-center z-10 perspective-container">
-        <div class="max-w-3xl mx-auto space-y-6 relative" data-aos="zoom-out-up" data-aos-duration="1000">
+    <!-- 3D Hero Section (Screen-Fit Optimized for Mobile & Desktop) -->
+    <section class="relative min-h-[78vh] sm:min-h-[84vh] flex items-center justify-center pt-24 sm:pt-28 pb-10 px-4 text-center z-10 perspective-container">
+        <div class="w-full max-w-3xl mx-auto space-y-5 sm:space-y-6 relative" data-aos="zoom-out-up" data-aos-duration="900">
             
             <!-- Levitating 3D Pill -->
-            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full glass-3d text-[10px] font-bold text-gold-300 uppercase tracking-widest shadow-neon-gold levitate">
+            <div class="inline-flex items-center gap-2 px-3.5 sm:px-4 py-1.5 rounded-full glass-3d text-[9px] sm:text-[10px] font-bold text-gold-300 uppercase tracking-widest shadow-neon-gold levitate">
                 <span class="w-2 h-2 rounded-full bg-gold-400 badge-pulse"></span> Certified Web Developer & 3D Studio
             </div>
 
             <!-- 3D Extruded Brand Title -->
             <div class="flex flex-col items-center justify-center gap-3">
-                <h1 class="font-heading font-black text-4xl sm:text-7xl tracking-tight text-white leading-tight drop-shadow-[0_12px_30px_rgba(0,0,0,0.95)]">
+                <h1 class="font-heading font-black text-[38px] xs:text-5xl sm:text-7xl tracking-tight text-white leading-[1.05] drop-shadow-[0_12px_30px_rgba(0,0,0,0.95)]">
                     GAURAV<span class="gold-3d-title">EDITZ09</span>
                 </h1>
                 
                 <!-- 3D Tilt Badges Grid -->
-                <div class="flex flex-wrap items-center justify-center gap-3 pt-1">
-                    <div data-tilt data-tilt-max="18" data-tilt-speed="350" data-tilt-glare data-tilt-max-glare="0.4" class="flex items-center gap-2 glass-3d px-4 py-2 rounded-xl shadow-3d-ultra cursor-pointer">
-                        <img src="badge.png" alt="Canva Certified" class="w-5 h-5 object-contain pop-3d" onerror="this.onerror=null; this.src='https://placehold.co/20x20/070709/d4af37?text=✓';">
-                        <span class="text-[10px] uppercase font-bold text-gold-300 tracking-wider pop-3d-subtle">Canva Certified</span>
+                <div class="flex flex-wrap items-center justify-center gap-2 sm:gap-3 pt-1">
+                    <div data-tilt data-tilt-max="14" data-tilt-speed="350" data-tilt-glare data-tilt-max-glare="0.35" class="flex items-center gap-2 glass-3d px-3 sm:px-4 py-1.5 sm:py-2 rounded-xl shadow-3d-ultra cursor-pointer">
+                        <img src="badge.png" alt="Canva Certified" class="w-4 h-4 sm:w-5 sm:h-5 object-contain pop-3d" onerror="this.onerror=null; this.src='https://placehold.co/20x20/070709/d4af37?text=✓';">
+                        <span class="text-[9px] sm:text-[10px] uppercase font-bold text-gold-300 tracking-wider pop-3d-subtle">Canva Certified</span>
                     </div>
-                    <div data-tilt data-tilt-max="18" data-tilt-speed="350" data-tilt-glare data-tilt-max-glare="0.4" class="flex items-center gap-2 glass-3d px-4 py-2 rounded-xl shadow-3d-ultra cursor-pointer">
+                    <div data-tilt data-tilt-max="14" data-tilt-speed="350" data-tilt-glare data-tilt-max-glare="0.35" class="flex items-center gap-2 glass-3d px-3 sm:px-4 py-1.5 sm:py-2 rounded-xl shadow-3d-ultra cursor-pointer">
                         <i class="fa-solid fa-code text-gold-400 text-xs pop-3d"></i>
-                        <span class="text-[10px] uppercase font-bold text-gold-300 tracking-wider pop-3d-subtle">freeCodeCamp Developer</span>
+                        <span class="text-[9px] sm:text-[10px] uppercase font-bold text-gold-300 tracking-wider pop-3d-subtle">freeCodeCamp Developer</span>
                     </div>
                 </div>
             </div>
 
-            <p class="text-sm sm:text-lg text-slate-200 font-light max-w-xl mx-auto leading-relaxed drop-shadow-[0_4px_12px_rgba(0,0,0,0.9)]">
+            <p class="text-[13px] sm:text-lg text-slate-200 font-light max-w-xl mx-auto leading-relaxed drop-shadow-[0_4px_12px_rgba(0,0,0,0.9)] px-1">
                 Elite Website Designing & Google Publishing, high-converting admission pamphlets, brand creatives, and studio voiceover ads.
             </p>
 
             <!-- 3D Tactile Action Buttons -->
-            <div class="pt-2 flex flex-col sm:flex-row items-center justify-center gap-4">
-                <a href="#services" class="w-full sm:w-auto px-8 py-3.5 rounded-xl gold-button-3d text-cyber-950 font-black text-xs uppercase tracking-wider flex items-center justify-center gap-2">
+            <div class="pt-1 sm:pt-2 flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 max-w-md sm:max-w-none mx-auto">
+                <a href="#services" class="w-full sm:w-auto px-7 sm:px-8 py-3.5 rounded-xl gold-button-3d text-cyber-950 font-black text-xs uppercase tracking-wider flex items-center justify-center gap-2">
                     <span>Explore Our Services</span>
                     <i class="fa-solid fa-arrow-down text-xs"></i>
                 </a>
-                <a href="https://wa.me/919122744923?text=Hi%20Gaurav,%20I%20want%20to%20discuss%20a%20project." target="_blank" class="w-full sm:w-auto px-8 py-3.5 rounded-xl glass-3d text-slate-100 font-bold text-xs uppercase tracking-wider flex items-center justify-center gap-2 hover:text-gold-300">
+                <a href="https://wa.me/919122744923?text=Hi%20Gaurav,%20I%20want%20to%20discuss%20a%20project." target="_blank" class="w-full sm:w-auto px-7 sm:px-8 py-3.5 rounded-xl glass-3d text-slate-100 font-bold text-xs uppercase tracking-wider flex items-center justify-center gap-2 hover:text-gold-300">
                     <i class="fa-brands fa-whatsapp text-emerald-400 text-base"></i>
                     <span>Direct WhatsApp</span>
                 </a>
             </div>
 
-            <!-- Quick Jump Navigation Pills -->
-            <div class="pt-4">
+            <!-- Quick Jump Navigation Pills (Mobile Scroll Friendly) -->
+            <div class="pt-3 sm:pt-4 w-full">
                 <div class="flex items-center justify-start sm:justify-center gap-2 overflow-x-auto no-scrollbar pb-2 px-1">
                     <a href="#certification" class="shrink-0 px-3.5 py-1.5 rounded-full glass-3d text-[10px] font-bold text-gold-300 uppercase tracking-wider hover:border-gold-400"><i class="fa-solid fa-award mr-1"></i> Degrees</a>
                     <a href="#services" class="shrink-0 px-3.5 py-1.5 rounded-full glass-3d text-[10px] font-bold text-slate-200 uppercase tracking-wider hover:text-gold-300">Services</a>
@@ -296,17 +307,17 @@
     </section>
 
     <!-- 3D PROFESSIONAL CERTIFICATION SECTION (TAP TO ZOOM) -->
-    <section id="certification" class="py-16 px-4 max-w-4xl mx-auto z-10 relative perspective-container" data-aos="fade-up">
-        <div class="mb-10 text-center space-y-2">
+    <section id="certification" class="py-12 sm:py-16 px-4 max-w-4xl mx-auto z-10 relative perspective-container" data-aos="fade-up">
+        <div class="mb-8 sm:mb-10 text-center space-y-2">
             <span class="text-[10px] uppercase tracking-widest text-gold-400 font-bold px-3.5 py-1 rounded-full glass-3d shadow-neon-gold">Verified Credentials & Degrees</span>
             <h2 class="font-heading font-extrabold text-2xl sm:text-4xl text-white">OFFICIAL CERTIFICATIONS</h2>
             <p class="text-slate-300 text-xs font-light max-w-md mx-auto">Tap any certificate to view full-screen HD zoom.</p>
         </div>
 
-        <div class="space-y-8">
+        <div class="space-y-6 sm:space-y-8">
             <!-- 1. freeCodeCamp Responsive Web Design Certificate -->
-            <div data-tilt data-tilt-max="7" data-tilt-speed="350" data-tilt-glare data-tilt-max-glare="0.25" onclick="openImagePopup('web.png', 'freeCodeCamp Responsive Web Design Certification')" class="glass-3d p-5 sm:p-7 rounded-3xl shadow-3d-ultra space-y-4 group cursor-pointer">
-                <div class="absolute top-0 right-0 bg-gradient-to-l from-gold-500/25 to-transparent text-gold-300 text-[9px] font-extrabold uppercase px-4 py-1.5 rounded-bl-2xl border-l border-b border-gold-500/40 z-10 flex items-center gap-1.5">
+            <div data-tilt data-tilt-max="6" data-tilt-speed="350" data-tilt-glare data-tilt-max-glare="0.25" onclick="openImagePopup('web.png', 'freeCodeCamp Responsive Web Design Certification')" class="glass-3d p-4 sm:p-7 rounded-3xl shadow-3d-ultra space-y-4 group cursor-pointer">
+                <div class="absolute top-0 right-0 bg-gradient-to-l from-gold-500/25 to-transparent text-gold-300 text-[9px] font-extrabold uppercase px-3.5 sm:px-4 py-1.5 rounded-bl-2xl border-l border-b border-gold-500/40 z-10 flex items-center gap-1.5">
                     <i class="fa-solid fa-magnifying-glass-plus"></i> Tap to Zoom
                 </div>
                 <div class="rounded-2xl overflow-hidden border border-gold-500/35 bg-cyber-950 shadow-inner pop-3d">
@@ -316,14 +327,14 @@
                     <div class="inline-flex items-center gap-1.5 px-3 py-0.5 rounded-full bg-gold-500/10 text-gold-400 text-[10px] font-bold uppercase tracking-wider border border-gold-500/30 mb-1">
                         <i class="fa-solid fa-code"></i> freeCodeCamp.org
                     </div>
-                    <h3 class="font-heading font-extrabold text-lg text-white">Responsive Web Design Developer Certification</h3>
+                    <h3 class="font-heading font-extrabold text-base sm:text-lg text-white">Responsive Web Design Developer Certification</h3>
                     <p class="text-slate-300 text-xs font-light">Representing approximately 300 hours of rigorous web development work.</p>
                 </div>
             </div>
 
             <!-- 2. Canva Graphic Design Certificate -->
-            <div data-tilt data-tilt-max="7" data-tilt-speed="350" data-tilt-glare data-tilt-max-glare="0.25" onclick="openImagePopup('certificate.png', 'Canva Graphic Design Essentials Certification')" class="glass-3d p-5 sm:p-7 rounded-3xl shadow-3d-ultra space-y-4 group cursor-pointer">
-                <div class="absolute top-0 right-0 bg-gradient-to-l from-gold-500/25 to-transparent text-gold-300 text-[9px] font-extrabold uppercase px-4 py-1.5 rounded-bl-2xl border-l border-b border-gold-500/40 z-10 flex items-center gap-1.5">
+            <div data-tilt data-tilt-max="6" data-tilt-speed="350" data-tilt-glare data-tilt-max-glare="0.25" onclick="openImagePopup('certificate.png', 'Canva Graphic Design Essentials Certification')" class="glass-3d p-4 sm:p-7 rounded-3xl shadow-3d-ultra space-y-4 group cursor-pointer">
+                <div class="absolute top-0 right-0 bg-gradient-to-l from-gold-500/25 to-transparent text-gold-300 text-[9px] font-extrabold uppercase px-3.5 sm:px-4 py-1.5 rounded-bl-2xl border-l border-b border-gold-500/40 z-10 flex items-center gap-1.5">
                     <i class="fa-solid fa-magnifying-glass-plus"></i> Tap to Zoom
                 </div>
                 <div class="rounded-2xl overflow-hidden border border-gold-500/35 bg-cyber-950 shadow-inner pop-3d">
@@ -333,7 +344,7 @@
                     <div class="inline-flex items-center gap-1.5 px-3 py-0.5 rounded-full bg-gold-500/10 text-gold-400 text-[10px] font-bold uppercase tracking-wider border border-gold-500/30 mb-1">
                         <i class="fa-solid fa-award"></i> Canva Design School
                     </div>
-                    <h3 class="font-heading font-extrabold text-lg text-white">Graphic Design Essentials Certification</h3>
+                    <h3 class="font-heading font-extrabold text-base sm:text-lg text-white">Graphic Design Essentials Certification</h3>
                     <p class="text-slate-300 text-xs font-light">Certified expertise in core design principles, typography, and visual branding.</p>
                 </div>
             </div>
@@ -341,8 +352,8 @@
     </section>
 
     <!-- 3D OUR SERVICES SECTION -->
-    <section id="services" class="py-16 px-4 max-w-7xl mx-auto z-10 relative perspective-container" data-aos="fade-up">
-        <div class="mb-10 text-center space-y-2">
+    <section id="services" class="py-12 sm:py-16 px-4 max-w-7xl mx-auto z-10 relative perspective-container" data-aos="fade-up">
+        <div class="mb-8 sm:mb-10 text-center space-y-2">
             <span class="text-[10px] uppercase tracking-widest text-gold-400 font-bold px-3 py-1 rounded-full glass-3d">What We Offer</span>
             <h2 class="font-heading font-extrabold text-2xl sm:text-4xl text-white">OUR SERVICES</h2>
             <p class="text-slate-300 text-xs max-w-lg mx-auto font-light">
@@ -350,65 +361,65 @@
             </p>
         </div>
 
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
-            <div data-tilt data-tilt-max="12" data-tilt-speed="350" data-tilt-glare data-tilt-max-glare="0.3" onclick="selectServiceAndScroll('Website Design & Google Publishing')" class="glass-3d p-6 rounded-2xl space-y-3 shadow-3d-ultra cursor-pointer group">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
+            <div data-tilt data-tilt-max="10" data-tilt-speed="350" data-tilt-glare data-tilt-max-glare="0.25" onclick="selectServiceAndScroll('Website Design & Google Publishing')" class="glass-3d p-5 sm:p-6 rounded-2xl space-y-3 shadow-3d-ultra cursor-pointer group">
                 <div class="flex items-center justify-between">
-                    <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-gold-400/30 to-gold-600/10 text-gold-300 flex items-center justify-center text-xl border border-gold-500/45 pop-3d-high shadow-neon-gold"><i class="fa-solid fa-laptop-code"></i></div>
+                    <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-xl bg-gradient-to-br from-gold-400/30 to-gold-600/10 text-gold-300 flex items-center justify-center text-lg sm:text-xl border border-gold-500/45 pop-3d-high shadow-neon-gold"><i class="fa-solid fa-laptop-code"></i></div>
                     <span class="text-[10px] font-bold text-gold-400 uppercase tracking-wider group-hover:translate-x-1 transition-transform">Book <i class="fa-solid fa-arrow-right ml-0.5"></i></span>
                 </div>
-                <h3 class="font-heading font-bold text-white text-base pop-3d">Website Design & Google Publishing</h3>
+                <h3 class="font-heading font-bold text-white text-sm sm:text-base pop-3d">Website Design & Google Publishing</h3>
                 <p class="text-slate-300 text-xs font-light leading-relaxed pop-3d-subtle">Custom responsive websites designed and officially indexed & published on Google Search results.</p>
             </div>
-            <div data-tilt data-tilt-max="12" data-tilt-speed="350" data-tilt-glare data-tilt-max-glare="0.3" onclick="selectServiceAndScroll('Pamphlets & Admission Posters')" class="glass-3d p-6 rounded-2xl space-y-3 shadow-3d-ultra cursor-pointer group">
+            <div data-tilt data-tilt-max="10" data-tilt-speed="350" data-tilt-glare data-tilt-max-glare="0.25" onclick="selectServiceAndScroll('Pamphlets & Admission Posters')" class="glass-3d p-5 sm:p-6 rounded-2xl space-y-3 shadow-3d-ultra cursor-pointer group">
                 <div class="flex items-center justify-between">
-                    <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-gold-400/30 to-gold-600/10 text-gold-300 flex items-center justify-center text-xl border border-gold-500/45 pop-3d-high shadow-neon-gold"><i class="fa-solid fa-bullhorn"></i></div>
+                    <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-xl bg-gradient-to-br from-gold-400/30 to-gold-600/10 text-gold-300 flex items-center justify-center text-lg sm:text-xl border border-gold-500/45 pop-3d-high shadow-neon-gold"><i class="fa-solid fa-bullhorn"></i></div>
                     <span class="text-[10px] font-bold text-gold-400 uppercase tracking-wider group-hover:translate-x-1 transition-transform">Book <i class="fa-solid fa-arrow-right ml-0.5"></i></span>
                 </div>
-                <h3 class="font-heading font-bold text-white text-base pop-3d">Pamphlets & Admission Posters</h3>
+                <h3 class="font-heading font-bold text-white text-sm sm:text-base pop-3d">Pamphlets & Admission Posters</h3>
                 <p class="text-slate-300 text-xs font-light leading-relaxed pop-3d-subtle">Eye-catching school admission pamphlets, coaching banners, and promotional posters.</p>
             </div>
-            <div data-tilt data-tilt-max="12" data-tilt-speed="350" data-tilt-glare data-tilt-max-glare="0.3" onclick="selectServiceAndScroll('Invitation Design Samples')" class="glass-3d p-6 rounded-2xl space-y-3 shadow-3d-ultra cursor-pointer group">
+            <div data-tilt data-tilt-max="10" data-tilt-speed="350" data-tilt-glare data-tilt-max-glare="0.25" onclick="selectServiceAndScroll('Invitation Design Samples')" class="glass-3d p-5 sm:p-6 rounded-2xl space-y-3 shadow-3d-ultra cursor-pointer group">
                 <div class="flex items-center justify-between">
-                    <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-gold-400/30 to-gold-600/10 text-gold-300 flex items-center justify-center text-xl border border-gold-500/45 pop-3d-high shadow-neon-gold"><i class="fa-solid fa-envelope-open-text"></i></div>
+                    <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-xl bg-gradient-to-br from-gold-400/30 to-gold-600/10 text-gold-300 flex items-center justify-center text-lg sm:text-xl border border-gold-500/45 pop-3d-high shadow-neon-gold"><i class="fa-solid fa-envelope-open-text"></i></div>
                     <span class="text-[10px] font-bold text-gold-400 uppercase tracking-wider group-hover:translate-x-1 transition-transform">Book <i class="fa-solid fa-arrow-right ml-0.5"></i></span>
                 </div>
-                <h3 class="font-heading font-bold text-white text-base pop-3d">Invitation Design Samples</h3>
+                <h3 class="font-heading font-bold text-white text-sm sm:text-base pop-3d">Invitation Design Samples</h3>
                 <p class="text-slate-300 text-xs font-light leading-relaxed pop-3d-subtle">Stunning digital and printable invitation cards for weddings, birthdays, and grand openings.</p>
             </div>
-            <div data-tilt data-tilt-max="12" data-tilt-speed="350" data-tilt-glare data-tilt-max-glare="0.3" onclick="selectServiceAndScroll('Festival Wishes Showcase')" class="glass-3d p-6 rounded-2xl space-y-3 shadow-3d-ultra cursor-pointer group">
+            <div data-tilt data-tilt-max="10" data-tilt-speed="350" data-tilt-glare data-tilt-max-glare="0.25" onclick="selectServiceAndScroll('Festival Wishes Showcase')" class="glass-3d p-5 sm:p-6 rounded-2xl space-y-3 shadow-3d-ultra cursor-pointer group">
                 <div class="flex items-center justify-between">
-                    <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-gold-400/30 to-gold-600/10 text-gold-300 flex items-center justify-center text-xl border border-gold-500/45 pop-3d-high shadow-neon-gold"><i class="fa-solid fa-calendar-days"></i></div>
+                    <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-xl bg-gradient-to-br from-gold-400/30 to-gold-600/10 text-gold-300 flex items-center justify-center text-lg sm:text-xl border border-gold-500/45 pop-3d-high shadow-neon-gold"><i class="fa-solid fa-calendar-days"></i></div>
                     <span class="text-[10px] font-bold text-gold-400 uppercase tracking-wider group-hover:translate-x-1 transition-transform">Book <i class="fa-solid fa-arrow-right ml-0.5"></i></span>
                 </div>
-                <h3 class="font-heading font-bold text-white text-base pop-3d">Festival Wishes Showcase</h3>
+                <h3 class="font-heading font-bold text-white text-sm sm:text-base pop-3d">Festival Wishes Showcase</h3>
                 <p class="text-slate-300 text-xs font-light leading-relaxed pop-3d-subtle">Custom festival greeting posts and branded creatives for all major celebrations.</p>
             </div>
-            <div data-tilt data-tilt-max="12" data-tilt-speed="350" data-tilt-glare data-tilt-max-glare="0.3" onclick="selectServiceAndScroll('Social Media Creatives')" class="glass-3d p-6 rounded-2xl space-y-3 shadow-3d-ultra cursor-pointer group">
+            <div data-tilt data-tilt-max="10" data-tilt-speed="350" data-tilt-glare data-tilt-max-glare="0.25" onclick="selectServiceAndScroll('Social Media Creatives')" class="glass-3d p-5 sm:p-6 rounded-2xl space-y-3 shadow-3d-ultra cursor-pointer group">
                 <div class="flex items-center justify-between">
-                    <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-gold-400/30 to-gold-600/10 text-gold-300 flex items-center justify-center text-xl border border-gold-500/45 pop-3d-high shadow-neon-gold"><i class="fa-solid fa-share-nodes"></i></div>
+                    <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-xl bg-gradient-to-br from-gold-400/30 to-gold-600/10 text-gold-300 flex items-center justify-center text-lg sm:text-xl border border-gold-500/45 pop-3d-high shadow-neon-gold"><i class="fa-solid fa-share-nodes"></i></div>
                     <span class="text-[10px] font-bold text-gold-400 uppercase tracking-wider group-hover:translate-x-1 transition-transform">Book <i class="fa-solid fa-arrow-right ml-0.5"></i></span>
                 </div>
-                <h3 class="font-heading font-bold text-white text-base pop-3d">Social Media Creatives</h3>
+                <h3 class="font-heading font-bold text-white text-sm sm:text-base pop-3d">Social Media Creatives</h3>
                 <p class="text-slate-300 text-xs font-light leading-relaxed pop-3d-subtle">Engaging Instagram posts, stories, carousels, and YouTube thumbnails.</p>
             </div>
-            <div data-tilt data-tilt-max="12" data-tilt-speed="350" data-tilt-glare data-tilt-max-glare="0.3" onclick="selectServiceAndScroll('Portrait Voiceover Ads')" class="glass-3d p-6 rounded-2xl space-y-3 shadow-3d-ultra cursor-pointer group">
+            <div data-tilt data-tilt-max="10" data-tilt-speed="350" data-tilt-glare data-tilt-max-glare="0.25" onclick="selectServiceAndScroll('Portrait Voiceover Ads')" class="glass-3d p-5 sm:p-6 rounded-2xl space-y-3 shadow-3d-ultra cursor-pointer group">
                 <div class="flex items-center justify-between">
-                    <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-gold-400/30 to-gold-600/10 text-gold-300 flex items-center justify-center text-xl border border-gold-500/45 pop-3d-high shadow-neon-gold"><i class="fa-solid fa-microphone-lines"></i></div>
+                    <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-xl bg-gradient-to-br from-gold-400/30 to-gold-600/10 text-gold-300 flex items-center justify-center text-lg sm:text-xl border border-gold-500/45 pop-3d-high shadow-neon-gold"><i class="fa-solid fa-microphone-lines"></i></div>
                     <span class="text-[10px] font-bold text-gold-400 uppercase tracking-wider group-hover:translate-x-1 transition-transform">Book <i class="fa-solid fa-arrow-right ml-0.5"></i></span>
                 </div>
-                <h3 class="font-heading font-bold text-white text-base pop-3d">Portrait Voiceover Ads</h3>
+                <h3 class="font-heading font-bold text-white text-sm sm:text-base pop-3d">Portrait Voiceover Ads</h3>
                 <p class="text-slate-300 text-xs font-light leading-relaxed pop-3d-subtle">Studio-grade vertical video ads paired with professional voiceovers for reels and shorts.</p>
             </div>
         </div>
     </section>
 
     <!-- 1. PAMPHLETS & ADMISSION POSTERS (TAP TO ZOOM) -->
-    <section id="pamphlets" class="py-16 px-4 max-w-7xl mx-auto z-10 relative" data-aos="fade-up">
-        <div class="mb-8 text-center space-y-1">
+    <section id="pamphlets" class="py-12 sm:py-16 px-4 max-w-7xl mx-auto z-10 relative" data-aos="fade-up">
+        <div class="mb-6 sm:mb-8 text-center space-y-1">
             <h2 class="font-heading font-extrabold text-xl sm:text-3xl text-white">PAMPHLETS & ADMISSION POSTERS</h2>
             <p class="text-slate-400 text-[11px]">Tap poster to zoom full screen</p>
         </div>
-        <div class="relative max-w-xs sm:max-w-sm mx-auto">
+        <div class="relative w-full max-w-[270px] xs:max-w-xs sm:max-w-sm mx-auto">
             <div id="slider-container-1" class="overflow-hidden rounded-3xl glass-3d shadow-3d-ultra bg-cyber-900">
                 <div id="slider-track-1" class="flex transition-transform duration-500 ease-in-out">
                     <div onclick="openImagePopup('a.png', 'Admission Pamphlet Sample 1')" class="min-w-full aspect-[3/4] relative flex items-center justify-center bg-cyber-950 cursor-pointer"><img src="a.png" class="w-full h-full object-contain" onerror="this.onerror=null; this.src='https://placehold.co/600x800/0c0c10/d4af37?text=Pamphlet';"></div>
@@ -419,18 +430,18 @@
                     <div onclick="openImagePopup('a6.png', 'Admission Pamphlet Sample 6')" class="min-w-full aspect-[3/4] relative flex items-center justify-center bg-cyber-950 cursor-pointer"><img src="a6.png" class="w-full h-full object-contain" onerror="this.onerror=null; this.src='https://placehold.co/600x800/0c0c10/d4af37?text=Pamphlet';"></div>
                 </div>
             </div>
-            <button onclick="prevSlide(1)" class="absolute left-[-14px] top-1/2 -translate-y-1/2 w-10 h-10 rounded-full glass-3d text-gold-400 flex items-center justify-center shadow-xl z-25 active:scale-90" aria-label="Previous"><i class="fa-solid fa-chevron-left text-xs"></i></button>
-            <button onclick="nextSlide(1)" class="absolute right-[-14px] top-1/2 -translate-y-1/2 w-10 h-10 rounded-full glass-3d text-gold-400 flex items-center justify-center shadow-xl z-25 active:scale-90" aria-label="Next"><i class="fa-solid fa-chevron-right text-xs"></i></button>
+            <button onclick="prevSlide(1)" class="absolute left-2 sm:left-[-16px] top-1/2 -translate-y-1/2 w-9 h-9 sm:w-10 sm:h-10 rounded-full glass-3d text-gold-400 flex items-center justify-center shadow-xl z-25 active:scale-90" aria-label="Previous"><i class="fa-solid fa-chevron-left text-xs"></i></button>
+            <button onclick="nextSlide(1)" class="absolute right-2 sm:right-[-16px] top-1/2 -translate-y-1/2 w-9 h-9 sm:w-10 sm:h-10 rounded-full glass-3d text-gold-400 flex items-center justify-center shadow-xl z-25 active:scale-90" aria-label="Next"><i class="fa-solid fa-chevron-right text-xs"></i></button>
         </div>
     </section>
 
     <!-- 2. INVITATION DESIGN SAMPLES (TAP TO ZOOM) -->
-    <section id="invitations" class="py-16 px-4 max-w-7xl mx-auto z-10 relative" data-aos="fade-up">
-        <div class="mb-8 text-center space-y-1">
+    <section id="invitations" class="py-12 sm:py-16 px-4 max-w-7xl mx-auto z-10 relative" data-aos="fade-up">
+        <div class="mb-6 sm:mb-8 text-center space-y-1">
             <h2 class="font-heading font-extrabold text-xl sm:text-3xl text-white">INVITATION DESIGN SAMPLES</h2>
             <p class="text-slate-400 text-[11px]">Tap card to zoom full screen</p>
         </div>
-        <div class="relative max-w-xs sm:max-w-sm mx-auto">
+        <div class="relative w-full max-w-[270px] xs:max-w-xs sm:max-w-sm mx-auto">
             <div id="slider-container-2" class="overflow-hidden rounded-3xl glass-3d shadow-3d-ultra bg-cyber-900">
                 <div id="slider-track-2" class="flex transition-transform duration-500 ease-in-out">
                     <div onclick="openImagePopup('i.png', 'Invitation Design Sample 1')" class="min-w-full aspect-[3/4] relative flex items-center justify-center bg-cyber-950 cursor-pointer"><img src="i.png" class="w-full h-full object-contain" onerror="this.onerror=null; this.src='https://placehold.co/600x800/0c0c10/d4af37?text=Invitation';"></div>
@@ -439,18 +450,18 @@
                     <div onclick="openImagePopup('i4.png', 'Invitation Design Sample 4')" class="min-w-full aspect-[3/4] relative flex items-center justify-center bg-cyber-950 cursor-pointer"><img src="i4.png" class="w-full h-full object-contain" onerror="this.onerror=null; this.src='https://placehold.co/600x800/0c0c10/d4af37?text=Invitation';"></div>
                 </div>
             </div>
-            <button onclick="prevSlide(2)" class="absolute left-[-14px] top-1/2 -translate-y-1/2 w-10 h-10 rounded-full glass-3d text-gold-400 flex items-center justify-center shadow-xl z-25 active:scale-90" aria-label="Previous"><i class="fa-solid fa-chevron-left text-xs"></i></button>
-            <button onclick="nextSlide(2)" class="absolute right-[-14px] top-1/2 -translate-y-1/2 w-10 h-10 rounded-full glass-3d text-gold-400 flex items-center justify-center shadow-xl z-25 active:scale-90" aria-label="Next"><i class="fa-solid fa-chevron-right text-xs"></i></button>
+            <button onclick="prevSlide(2)" class="absolute left-2 sm:left-[-16px] top-1/2 -translate-y-1/2 w-9 h-9 sm:w-10 sm:h-10 rounded-full glass-3d text-gold-400 flex items-center justify-center shadow-xl z-25 active:scale-90" aria-label="Previous"><i class="fa-solid fa-chevron-left text-xs"></i></button>
+            <button onclick="nextSlide(2)" class="absolute right-2 sm:right-[-16px] top-1/2 -translate-y-1/2 w-9 h-9 sm:w-10 sm:h-10 rounded-full glass-3d text-gold-400 flex items-center justify-center shadow-xl z-25 active:scale-90" aria-label="Next"><i class="fa-solid fa-chevron-right text-xs"></i></button>
         </div>
     </section>
 
     <!-- 3. FESTIVAL WISHES SHOWCASE (TAP TO ZOOM) -->
-    <section id="festivals" class="py-16 px-4 max-w-7xl mx-auto z-10 relative" data-aos="fade-up">
-        <div class="mb-8 text-center space-y-1">
+    <section id="festivals" class="py-12 sm:py-16 px-4 max-w-7xl mx-auto z-10 relative" data-aos="fade-up">
+        <div class="mb-6 sm:mb-8 text-center space-y-1">
             <h2 class="font-heading font-extrabold text-xl sm:text-3xl text-white">FESTIVAL WISHES SHOWCASE</h2>
             <p class="text-slate-400 text-[11px]">Tap post to zoom full screen</p>
         </div>
-        <div class="relative max-w-xs sm:max-w-sm mx-auto">
+        <div class="relative w-full max-w-[270px] xs:max-w-xs sm:max-w-sm mx-auto">
             <div id="slider-container-3" class="overflow-hidden rounded-3xl glass-3d shadow-3d-ultra bg-cyber-900">
                 <div id="slider-track-3" class="flex transition-transform duration-500 ease-in-out">
                     <div onclick="openImagePopup('r.png', 'Festival Creative Sample 1')" class="min-w-full aspect-[3/4] relative flex items-center justify-center bg-cyber-950 cursor-pointer"><img src="r.png" class="w-full h-full object-contain" onerror="this.onerror=null; this.src='https://placehold.co/600x800/0c0c10/d4af37?text=Festival';"></div>
@@ -458,18 +469,18 @@
                     <div onclick="openImagePopup('r3.png', 'Festival Creative Sample 3')" class="min-w-full aspect-[3/4] relative flex items-center justify-center bg-cyber-950 cursor-pointer"><img src="r3.png" class="w-full h-full object-contain" onerror="this.onerror=null; this.src='https://placehold.co/600x800/0c0c10/d4af37?text=Festival';"></div>
                 </div>
             </div>
-            <button onclick="prevSlide(3)" class="absolute left-[-14px] top-1/2 -translate-y-1/2 w-10 h-10 rounded-full glass-3d text-gold-400 flex items-center justify-center shadow-xl z-25 active:scale-90" aria-label="Previous"><i class="fa-solid fa-chevron-left text-xs"></i></button>
-            <button onclick="nextSlide(3)" class="absolute right-[-14px] top-1/2 -translate-y-1/2 w-10 h-10 rounded-full glass-3d text-gold-400 flex items-center justify-center shadow-xl z-25 active:scale-90" aria-label="Next"><i class="fa-solid fa-chevron-right text-xs"></i></button>
+            <button onclick="prevSlide(3)" class="absolute left-2 sm:left-[-16px] top-1/2 -translate-y-1/2 w-9 h-9 sm:w-10 sm:h-10 rounded-full glass-3d text-gold-400 flex items-center justify-center shadow-xl z-25 active:scale-90" aria-label="Previous"><i class="fa-solid fa-chevron-left text-xs"></i></button>
+            <button onclick="nextSlide(3)" class="absolute right-2 sm:right-[-16px] top-1/2 -translate-y-1/2 w-9 h-9 sm:w-10 sm:h-10 rounded-full glass-3d text-gold-400 flex items-center justify-center shadow-xl z-25 active:scale-90" aria-label="Next"><i class="fa-solid fa-chevron-right text-xs"></i></button>
         </div>
     </section>
 
     <!-- 4. SOCIAL MEDIA CREATIVES (TAP TO ZOOM) -->
-    <section id="social" class="py-16 px-4 max-w-7xl mx-auto z-10 relative" data-aos="fade-up">
-        <div class="mb-8 text-center space-y-1">
+    <section id="social" class="py-12 sm:py-16 px-4 max-w-7xl mx-auto z-10 relative" data-aos="fade-up">
+        <div class="mb-6 sm:mb-8 text-center space-y-1">
             <h2 class="font-heading font-extrabold text-xl sm:text-3xl text-white">SOCIAL MEDIA CREATIVES</h2>
             <p class="text-slate-400 text-[11px]">Tap post to zoom full screen</p>
         </div>
-        <div class="relative max-w-xs sm:max-w-sm mx-auto">
+        <div class="relative w-full max-w-[270px] xs:max-w-xs sm:max-w-sm mx-auto">
             <div id="slider-container-4" class="overflow-hidden rounded-3xl glass-3d shadow-3d-ultra bg-cyber-900">
                 <div id="slider-track-4" class="flex transition-transform duration-500 ease-in-out">
                     <div onclick="openImagePopup('c.png', 'Social Media Creative 1')" class="min-w-full aspect-[3/4] relative flex items-center justify-center bg-cyber-950 cursor-pointer"><img src="c.png" class="w-full h-full object-contain" onerror="this.onerror=null; this.src='https://placehold.co/600x800/0c0c10/d4af37?text=Creative';"></div>
@@ -479,38 +490,38 @@
                     <div onclick="openImagePopup('c5.png', 'Social Media Creative 5')" class="min-w-full aspect-[3/4] relative flex items-center justify-center bg-cyber-950 cursor-pointer"><img src="c5.png" class="w-full h-full object-contain" onerror="this.onerror=null; this.src='https://placehold.co/600x800/0c0c10/d4af37?text=Creative';"></div>
                 </div>
             </div>
-            <button onclick="prevSlide(4)" class="absolute left-[-14px] top-1/2 -translate-y-1/2 w-10 h-10 rounded-full glass-3d text-gold-400 flex items-center justify-center shadow-xl z-25 active:scale-90" aria-label="Previous"><i class="fa-solid fa-chevron-left text-xs"></i></button>
-            <button onclick="nextSlide(4)" class="absolute right-[-14px] top-1/2 -translate-y-1/2 w-10 h-10 rounded-full glass-3d text-gold-400 flex items-center justify-center shadow-xl z-25 active:scale-90" aria-label="Next"><i class="fa-solid fa-chevron-right text-xs"></i></button>
+            <button onclick="prevSlide(4)" class="absolute left-2 sm:left-[-16px] top-1/2 -translate-y-1/2 w-9 h-9 sm:w-10 sm:h-10 rounded-full glass-3d text-gold-400 flex items-center justify-center shadow-xl z-25 active:scale-90" aria-label="Previous"><i class="fa-solid fa-chevron-left text-xs"></i></button>
+            <button onclick="nextSlide(4)" class="absolute right-2 sm:right-[-16px] top-1/2 -translate-y-1/2 w-9 h-9 sm:w-10 sm:h-10 rounded-full glass-3d text-gold-400 flex items-center justify-center shadow-xl z-25 active:scale-90" aria-label="Next"><i class="fa-solid fa-chevron-right text-xs"></i></button>
         </div>
     </section>
 
     <!-- 5. PORTRAIT VOICEOVER ADS -->
-    <section id="voiceover" class="py-16 px-4 max-w-7xl mx-auto z-10 relative" data-aos="fade-up">
-        <div class="mb-8 text-center space-y-1">
+    <section id="voiceover" class="py-12 sm:py-16 px-4 max-w-7xl mx-auto z-10 relative" data-aos="fade-up">
+        <div class="mb-6 sm:mb-8 text-center space-y-1">
             <h2 class="font-heading font-extrabold text-xl sm:text-3xl text-white">PORTRAIT VOICEOVER ADS</h2>
             <p class="text-slate-400 text-[11px]">Tap any reel to play with studio audio</p>
         </div>
 
-        <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-3.5">
-            <div class="glass-3d rounded-2xl p-2 cursor-pointer group shadow-3d-ultra" onclick="openVideoPopup('v0.mp4', 'Voiceover Ad - v0')"><div class="aspect-[9/16] rounded-xl overflow-hidden bg-cyber-950 relative flex items-center justify-center"><video class="w-full h-full object-cover pointer-events-none" autoplay muted loop playsinline preload="metadata"><source src="v0.mp4" type="video/mp4"></video><div class="absolute inset-0 bg-black/25 flex items-center justify-center"><div class="w-9 h-9 rounded-full bg-gradient-to-tr from-gold-600 to-gold-300 text-cyber-950 flex items-center justify-center shadow-neon-gold group-hover:scale-110 transition-transform"><i class="fa-solid fa-play text-xs ml-0.5"></i></div></div></div></div>
-            <div class="glass-3d rounded-2xl p-2 cursor-pointer group shadow-3d-ultra" onclick="openVideoPopup('v1.mp4', 'Voiceover Ad - v1')"><div class="aspect-[9/16] rounded-xl overflow-hidden bg-cyber-950 relative flex items-center justify-center"><video class="w-full h-full object-cover pointer-events-none" autoplay muted loop playsinline preload="metadata"><source src="v1.mp4" type="video/mp4"></video><div class="absolute inset-0 bg-black/25 flex items-center justify-center"><div class="w-9 h-9 rounded-full bg-gradient-to-tr from-gold-600 to-gold-300 text-cyber-950 flex items-center justify-center shadow-neon-gold group-hover:scale-110 transition-transform"><i class="fa-solid fa-play text-xs ml-0.5"></i></div></div></div></div>
-            <div class="glass-3d rounded-2xl p-2 cursor-pointer group shadow-3d-ultra" onclick="openVideoPopup('v2.mp4', 'Voiceover Ad - v2')"><div class="aspect-[9/16] rounded-xl overflow-hidden bg-cyber-950 relative flex items-center justify-center"><video class="w-full h-full object-cover pointer-events-none" autoplay muted loop playsinline preload="metadata"><source src="v2.mp4" type="video/mp4"></video><div class="absolute inset-0 bg-black/25 flex items-center justify-center"><div class="w-9 h-9 rounded-full bg-gradient-to-tr from-gold-600 to-gold-300 text-cyber-950 flex items-center justify-center shadow-neon-gold group-hover:scale-110 transition-transform"><i class="fa-solid fa-play text-xs ml-0.5"></i></div></div></div></div>
-            <div class="glass-3d rounded-2xl p-2 cursor-pointer group shadow-3d-ultra" onclick="openVideoPopup('v3.mp4', 'Voiceover Ad - v3')"><div class="aspect-[9/16] rounded-xl overflow-hidden bg-cyber-950 relative flex items-center justify-center"><video class="w-full h-full object-cover pointer-events-none" autoplay muted loop playsinline preload="metadata"><source src="v3.mp4" type="video/mp4"></video><div class="absolute inset-0 bg-black/25 flex items-center justify-center"><div class="w-9 h-9 rounded-full bg-gradient-to-tr from-gold-600 to-gold-300 text-cyber-950 flex items-center justify-center shadow-neon-gold group-hover:scale-110 transition-transform"><i class="fa-solid fa-play text-xs ml-0.5"></i></div></div></div></div>
-            <div class="glass-3d rounded-2xl p-2 cursor-pointer group shadow-3d-ultra" onclick="openVideoPopup('v4.mp4', 'Voiceover Ad - v4')"><div class="aspect-[9/16] rounded-xl overflow-hidden bg-cyber-950 relative flex items-center justify-center"><video class="w-full h-full object-cover pointer-events-none" autoplay muted loop playsinline preload="metadata"><source src="v4.mp4" type="video/mp4"></video><div class="absolute inset-0 bg-black/25 flex items-center justify-center"><div class="w-9 h-9 rounded-full bg-gradient-to-tr from-gold-600 to-gold-300 text-cyber-950 flex items-center justify-center shadow-neon-gold group-hover:scale-110 transition-transform"><i class="fa-solid fa-play text-xs ml-0.5"></i></div></div></div></div>
-            <div class="glass-3d rounded-2xl p-2 cursor-pointer group shadow-3d-ultra" onclick="openVideoPopup('v5.mp4', 'Voiceover Ad - v5')"><div class="aspect-[9/16] rounded-xl overflow-hidden bg-cyber-950 relative flex items-center justify-center"><video class="w-full h-full object-cover pointer-events-none" autoplay muted loop playsinline preload="metadata"><source src="v5.mp4" type="video/mp4"></video><div class="absolute inset-0 bg-black/25 flex items-center justify-center"><div class="w-9 h-9 rounded-full bg-gradient-to-tr from-gold-600 to-gold-300 text-cyber-950 flex items-center justify-center shadow-neon-gold group-hover:scale-110 transition-transform"><i class="fa-solid fa-play text-xs ml-0.5"></i></div></div></div></div>
-            <div class="glass-3d rounded-2xl p-2 cursor-pointer group shadow-3d-ultra" onclick="openVideoPopup('v6.mp4', 'Voiceover Ad - v6')"><div class="aspect-[9/16] rounded-xl overflow-hidden bg-cyber-950 relative flex items-center justify-center"><video class="w-full h-full object-cover pointer-events-none" autoplay muted loop playsinline preload="metadata"><source src="v6.mp4" type="video/mp4"></video><div class="absolute inset-0 bg-black/25 flex items-center justify-center"><div class="w-9 h-9 rounded-full bg-gradient-to-tr from-gold-600 to-gold-300 text-cyber-950 flex items-center justify-center shadow-neon-gold group-hover:scale-110 transition-transform"><i class="fa-solid fa-play text-xs ml-0.5"></i></div></div></div></div>
-            <div class="glass-3d rounded-2xl p-2 cursor-pointer group shadow-3d-ultra" onclick="openVideoPopup('v7.mp4', 'Voiceover Ad - v7')"><div class="aspect-[9/16] rounded-xl overflow-hidden bg-cyber-950 relative flex items-center justify-center"><video class="w-full h-full object-cover pointer-events-none" autoplay muted loop playsinline preload="metadata"><source src="v7.mp4" type="video/mp4"></video><div class="absolute inset-0 bg-black/25 flex items-center justify-center"><div class="w-9 h-9 rounded-full bg-gradient-to-tr from-gold-600 to-gold-300 text-cyber-950 flex items-center justify-center shadow-neon-gold group-hover:scale-110 transition-transform"><i class="fa-solid fa-play text-xs ml-0.5"></i></div></div></div></div>
-            <div class="glass-3d rounded-2xl p-2 cursor-pointer group shadow-3d-ultra" onclick="openVideoPopup('v8.mp4', 'Voiceover Ad - v8')"><div class="aspect-[9/16] rounded-xl overflow-hidden bg-cyber-950 relative flex items-center justify-center"><video class="w-full h-full object-cover pointer-events-none" autoplay muted loop playsinline preload="metadata"><source src="v8.mp4" type="video/mp4"></video><div class="absolute inset-0 bg-black/25 flex items-center justify-center"><div class="w-9 h-9 rounded-full bg-gradient-to-tr from-gold-600 to-gold-300 text-cyber-950 flex items-center justify-center shadow-neon-gold group-hover:scale-110 transition-transform"><i class="fa-solid fa-play text-xs ml-0.5"></i></div></div></div></div>
-            <div class="glass-3d rounded-2xl p-2 cursor-pointer group shadow-3d-ultra" onclick="openVideoPopup('v9.mp4', 'Voiceover Ad - v9')"><div class="aspect-[9/16] rounded-xl overflow-hidden bg-cyber-950 relative flex items-center justify-center"><video class="w-full h-full object-cover pointer-events-none" autoplay muted loop playsinline preload="metadata"><source src="v9.mp4" type="video/mp4"></video><div class="absolute inset-0 bg-black/25 flex items-center justify-center"><div class="w-9 h-9 rounded-full bg-gradient-to-tr from-gold-600 to-gold-300 text-cyber-950 flex items-center justify-center shadow-neon-gold group-hover:scale-110 transition-transform"><i class="fa-solid fa-play text-xs ml-0.5"></i></div></div></div></div>
+        <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-3 sm:gap-3.5">
+            <div class="glass-3d rounded-2xl p-1.5 sm:p-2 cursor-pointer group shadow-3d-ultra" onclick="openVideoPopup('v0.mp4', 'Voiceover Ad - v0')"><div class="aspect-[9/16] rounded-xl overflow-hidden bg-cyber-950 relative flex items-center justify-center"><video class="w-full h-full object-cover pointer-events-none" autoplay muted loop playsinline preload="metadata"><source src="v0.mp4" type="video/mp4"></video><div class="absolute inset-0 bg-black/25 flex items-center justify-center"><div class="w-9 h-9 rounded-full bg-gradient-to-tr from-gold-600 to-gold-300 text-cyber-950 flex items-center justify-center shadow-neon-gold group-hover:scale-110 transition-transform"><i class="fa-solid fa-play text-xs ml-0.5"></i></div></div></div></div>
+            <div class="glass-3d rounded-2xl p-1.5 sm:p-2 cursor-pointer group shadow-3d-ultra" onclick="openVideoPopup('v1.mp4', 'Voiceover Ad - v1')"><div class="aspect-[9/16] rounded-xl overflow-hidden bg-cyber-950 relative flex items-center justify-center"><video class="w-full h-full object-cover pointer-events-none" autoplay muted loop playsinline preload="metadata"><source src="v1.mp4" type="video/mp4"></video><div class="absolute inset-0 bg-black/25 flex items-center justify-center"><div class="w-9 h-9 rounded-full bg-gradient-to-tr from-gold-600 to-gold-300 text-cyber-950 flex items-center justify-center shadow-neon-gold group-hover:scale-110 transition-transform"><i class="fa-solid fa-play text-xs ml-0.5"></i></div></div></div></div>
+            <div class="glass-3d rounded-2xl p-1.5 sm:p-2 cursor-pointer group shadow-3d-ultra" onclick="openVideoPopup('v2.mp4', 'Voiceover Ad - v2')"><div class="aspect-[9/16] rounded-xl overflow-hidden bg-cyber-950 relative flex items-center justify-center"><video class="w-full h-full object-cover pointer-events-none" autoplay muted loop playsinline preload="metadata"><source src="v2.mp4" type="video/mp4"></video><div class="absolute inset-0 bg-black/25 flex items-center justify-center"><div class="w-9 h-9 rounded-full bg-gradient-to-tr from-gold-600 to-gold-300 text-cyber-950 flex items-center justify-center shadow-neon-gold group-hover:scale-110 transition-transform"><i class="fa-solid fa-play text-xs ml-0.5"></i></div></div></div></div>
+            <div class="glass-3d rounded-2xl p-1.5 sm:p-2 cursor-pointer group shadow-3d-ultra" onclick="openVideoPopup('v3.mp4', 'Voiceover Ad - v3')"><div class="aspect-[9/16] rounded-xl overflow-hidden bg-cyber-950 relative flex items-center justify-center"><video class="w-full h-full object-cover pointer-events-none" autoplay muted loop playsinline preload="metadata"><source src="v3.mp4" type="video/mp4"></video><div class="absolute inset-0 bg-black/25 flex items-center justify-center"><div class="w-9 h-9 rounded-full bg-gradient-to-tr from-gold-600 to-gold-300 text-cyber-950 flex items-center justify-center shadow-neon-gold group-hover:scale-110 transition-transform"><i class="fa-solid fa-play text-xs ml-0.5"></i></div></div></div></div>
+            <div class="glass-3d rounded-2xl p-1.5 sm:p-2 cursor-pointer group shadow-3d-ultra" onclick="openVideoPopup('v4.mp4', 'Voiceover Ad - v4')"><div class="aspect-[9/16] rounded-xl overflow-hidden bg-cyber-950 relative flex items-center justify-center"><video class="w-full h-full object-cover pointer-events-none" autoplay muted loop playsinline preload="metadata"><source src="v4.mp4" type="video/mp4"></video><div class="absolute inset-0 bg-black/25 flex items-center justify-center"><div class="w-9 h-9 rounded-full bg-gradient-to-tr from-gold-600 to-gold-300 text-cyber-950 flex items-center justify-center shadow-neon-gold group-hover:scale-110 transition-transform"><i class="fa-solid fa-play text-xs ml-0.5"></i></div></div></div></div>
+            <div class="glass-3d rounded-2xl p-1.5 sm:p-2 cursor-pointer group shadow-3d-ultra" onclick="openVideoPopup('v5.mp4', 'Voiceover Ad - v5')"><div class="aspect-[9/16] rounded-xl overflow-hidden bg-cyber-950 relative flex items-center justify-center"><video class="w-full h-full object-cover pointer-events-none" autoplay muted loop playsinline preload="metadata"><source src="v5.mp4" type="video/mp4"></video><div class="absolute inset-0 bg-black/25 flex items-center justify-center"><div class="w-9 h-9 rounded-full bg-gradient-to-tr from-gold-600 to-gold-300 text-cyber-950 flex items-center justify-center shadow-neon-gold group-hover:scale-110 transition-transform"><i class="fa-solid fa-play text-xs ml-0.5"></i></div></div></div></div>
+            <div class="glass-3d rounded-2xl p-1.5 sm:p-2 cursor-pointer group shadow-3d-ultra" onclick="openVideoPopup('v6.mp4', 'Voiceover Ad - v6')"><div class="aspect-[9/16] rounded-xl overflow-hidden bg-cyber-950 relative flex items-center justify-center"><video class="w-full h-full object-cover pointer-events-none" autoplay muted loop playsinline preload="metadata"><source src="v6.mp4" type="video/mp4"></video><div class="absolute inset-0 bg-black/25 flex items-center justify-center"><div class="w-9 h-9 rounded-full bg-gradient-to-tr from-gold-600 to-gold-300 text-cyber-950 flex items-center justify-center shadow-neon-gold group-hover:scale-110 transition-transform"><i class="fa-solid fa-play text-xs ml-0.5"></i></div></div></div></div>
+            <div class="glass-3d rounded-2xl p-1.5 sm:p-2 cursor-pointer group shadow-3d-ultra" onclick="openVideoPopup('v7.mp4', 'Voiceover Ad - v7')"><div class="aspect-[9/16] rounded-xl overflow-hidden bg-cyber-950 relative flex items-center justify-center"><video class="w-full h-full object-cover pointer-events-none" autoplay muted loop playsinline preload="metadata"><source src="v7.mp4" type="video/mp4"></video><div class="absolute inset-0 bg-black/25 flex items-center justify-center"><div class="w-9 h-9 rounded-full bg-gradient-to-tr from-gold-600 to-gold-300 text-cyber-950 flex items-center justify-center shadow-neon-gold group-hover:scale-110 transition-transform"><i class="fa-solid fa-play text-xs ml-0.5"></i></div></div></div></div>
+            <div class="glass-3d rounded-2xl p-1.5 sm:p-2 cursor-pointer group shadow-3d-ultra" onclick="openVideoPopup('v8.mp4', 'Voiceover Ad - v8')"><div class="aspect-[9/16] rounded-xl overflow-hidden bg-cyber-950 relative flex items-center justify-center"><video class="w-full h-full object-cover pointer-events-none" autoplay muted loop playsinline preload="metadata"><source src="v8.mp4" type="video/mp4"></video><div class="absolute inset-0 bg-black/25 flex items-center justify-center"><div class="w-9 h-9 rounded-full bg-gradient-to-tr from-gold-600 to-gold-300 text-cyber-950 flex items-center justify-center shadow-neon-gold group-hover:scale-110 transition-transform"><i class="fa-solid fa-play text-xs ml-0.5"></i></div></div></div></div>
+            <div class="glass-3d rounded-2xl p-1.5 sm:p-2 cursor-pointer group shadow-3d-ultra" onclick="openVideoPopup('v9.mp4', 'Voiceover Ad - v9')"><div class="aspect-[9/16] rounded-xl overflow-hidden bg-cyber-950 relative flex items-center justify-center"><video class="w-full h-full object-cover pointer-events-none" autoplay muted loop playsinline preload="metadata"><source src="v9.mp4" type="video/mp4"></video><div class="absolute inset-0 bg-black/25 flex items-center justify-center"><div class="w-9 h-9 rounded-full bg-gradient-to-tr from-gold-600 to-gold-300 text-cyber-950 flex items-center justify-center shadow-neon-gold group-hover:scale-110 transition-transform"><i class="fa-solid fa-play text-xs ml-0.5"></i></div></div></div></div>
         </div>
     </section>
 
     <!-- Full-Screen Image Zoom Lightbox Modal -->
-    <div id="image-modal" class="fixed inset-0 z-[65] bg-black/95 backdrop-blur-md hidden items-center justify-center p-4">
+    <div id="image-modal" class="fixed inset-0 z-[65] bg-black/95 backdrop-blur-md hidden items-center justify-center p-3 sm:p-4">
         <div class="relative w-full max-w-2xl glass-3d rounded-3xl overflow-hidden shadow-2xl p-3 sm:p-4">
             <div class="flex items-center justify-between mb-2 px-1">
-                <span id="image-modal-title" class="text-[10px] uppercase tracking-widest font-bold text-gold-400">Preview</span>
-                <button onclick="closeImagePopup()" class="w-8 h-8 rounded-full bg-cyber-950 text-gold-400 border border-gold-500/40 flex items-center justify-center active:scale-90"><i class="fa-solid fa-xmark text-xs"></i></button>
+                <span id="image-modal-title" class="text-[10px] uppercase tracking-widest font-bold text-gold-400 truncate pr-2">Preview</span>
+                <button onclick="closeImagePopup()" class="w-8 h-8 rounded-full bg-cyber-950 text-gold-400 border border-gold-500/40 flex items-center justify-center active:scale-90 shrink-0"><i class="fa-solid fa-xmark text-xs"></i></button>
             </div>
             <div class="rounded-2xl overflow-hidden bg-cyber-950 flex items-center justify-center max-h-[78vh]">
                 <img id="modal-image" src="" alt="Full View" class="w-full h-auto max-h-[78vh] object-contain">
@@ -528,12 +539,12 @@
     </div>
 
     <!-- 6. OFFICIAL VISITING CARD (3D Interactive + Tap to Zoom) -->
-    <section id="visiting-card" class="py-16 px-4 max-w-4xl mx-auto z-10 relative perspective-container" data-aos="fade-up">
-        <div class="mb-8 text-center space-y-1">
+    <section id="visiting-card" class="py-12 sm:py-16 px-4 max-w-4xl mx-auto z-10 relative perspective-container" data-aos="fade-up">
+        <div class="mb-6 sm:mb-8 text-center space-y-1">
             <h2 class="font-heading font-extrabold text-xl sm:text-3xl text-white">OFFICIAL VISITING CARD</h2>
             <p class="text-slate-400 text-[11px]">Tap card to view full screen</p>
         </div>
-        <div data-tilt data-tilt-max="10" data-tilt-speed="350" data-tilt-glare data-tilt-max-glare="0.35" onclick="openImagePopup('car.png', 'GAURAVEDITZ09 Official Visiting Card')" class="glass-3d p-4 rounded-3xl shadow-3d-ultra cursor-pointer">
+        <div data-tilt data-tilt-max="8" data-tilt-speed="350" data-tilt-glare data-tilt-max-glare="0.3" onclick="openImagePopup('car.png', 'GAURAVEDITZ09 Official Visiting Card')" class="glass-3d p-3 sm:p-4 rounded-3xl shadow-3d-ultra cursor-pointer">
             <div class="rounded-2xl overflow-hidden border border-gold-500/35 bg-cyber-950 flex items-center justify-center pop-3d">
                 <img src="car.png" alt="Visiting Card" class="w-full h-auto object-cover rounded-xl" onerror="this.onerror=null; this.src='https://placehold.co/800x400/0c0c10/d4af37?text=Visiting+Card';">
             </div>
@@ -541,24 +552,24 @@
     </section>
 
     <!-- CLIENT TESTIMONIALS & ADD REVIEW -->
-    <section id="reviews" class="py-16 px-4 max-w-7xl mx-auto z-10 relative perspective-container" data-aos="fade-up">
+    <section id="reviews" class="py-12 sm:py-16 px-4 max-w-7xl mx-auto z-10 relative perspective-container" data-aos="fade-up">
         <div class="mb-8 text-center space-y-2">
             <span class="text-[10px] uppercase tracking-widest text-gold-400 font-bold px-3 py-1 rounded-full glass-3d">Client Feedback</span>
             <h2 class="font-heading font-extrabold text-xl sm:text-3xl text-white">WHAT OUR CLIENTS SAY</h2>
         </div>
 
-        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-10">
-            <div data-tilt data-tilt-max="9" data-tilt-speed="350" class="glass-3d p-5 rounded-2xl space-y-3 shadow-3d-ultra">
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-8 sm:mb-10">
+            <div data-tilt data-tilt-max="8" data-tilt-speed="350" class="glass-3d p-5 rounded-2xl space-y-3 shadow-3d-ultra">
                 <div class="flex text-gold-400 text-xs gap-1 pop-3d-subtle"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
                 <p class="text-slate-300 text-xs italic pop-3d-subtle">"Gaurav bhai ne hamari website design karke Google par publish karwai aur pamphlets bhi banaye. Ekdam professional kaam!"</p>
                 <div class="text-xs font-bold text-white pop-3d-subtle">— Rajesh Mishra, Principal</div>
             </div>
-            <div data-tilt data-tilt-max="9" data-tilt-speed="350" class="glass-3d p-5 rounded-2xl space-y-3 shadow-3d-ultra">
+            <div data-tilt data-tilt-max="8" data-tilt-speed="350" class="glass-3d p-5 rounded-2xl space-y-3 shadow-3d-ultra">
                 <div class="flex text-gold-400 text-xs gap-1 pop-3d-subtle"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
                 <p class="text-slate-300 text-xs italic pop-3d-subtle">"The website publishing on Google and voiceover ad quality are top-notch. Fast delivery and amazing finishing!"</p>
                 <div class="text-xs font-bold text-white pop-3d-subtle">— Amit Kumar, Business Owner</div>
             </div>
-            <div data-tilt data-tilt-max="9" data-tilt-speed="350" class="glass-3d p-5 rounded-2xl space-y-3 shadow-3d-ultra">
+            <div data-tilt data-tilt-max="8" data-tilt-speed="350" class="glass-3d p-5 rounded-2xl space-y-3 shadow-3d-ultra">
                 <div class="flex text-gold-400 text-xs gap-1 pop-3d-subtle"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
                 <p class="text-slate-300 text-xs italic pop-3d-subtle">"Website maintenance aur monthly poster plan le rakha hai aur kaam time par mil jata hai. Highly recommended!"</p>
                 <div class="text-xs font-bold text-white pop-3d-subtle">— Priya Sharma, Institute Director</div>
@@ -566,7 +577,7 @@
         </div>
 
         <!-- Add Review Form Box -->
-        <div class="max-w-md mx-auto glass-3d p-6 rounded-3xl shadow-3d-ultra">
+        <div class="max-w-md mx-auto glass-3d p-5 sm:p-6 rounded-3xl shadow-3d-ultra">
             <h3 class="font-heading font-bold text-base text-white mb-3 text-center">Add Your Review</h3>
             <form onsubmit="submitReview(event)" class="space-y-3">
                 <div>
@@ -583,16 +594,16 @@
     </section>
 
     <!-- About Section -->
-    <section id="about" class="py-16 px-4 max-w-7xl mx-auto z-10 relative perspective-container" data-aos="fade-up">
-        <div class="glass-3d p-6 sm:p-10 rounded-3xl grid grid-cols-1 md:grid-cols-12 gap-8 items-center text-center md:text-left shadow-3d-ultra">
+    <section id="about" class="py-12 sm:py-16 px-4 max-w-7xl mx-auto z-10 relative perspective-container" data-aos="fade-up">
+        <div class="glass-3d p-5 sm:p-10 rounded-3xl grid grid-cols-1 md:grid-cols-12 gap-6 sm:gap-8 items-center text-center md:text-left shadow-3d-ultra">
             <div class="md:col-span-5 flex justify-center">
-                <div data-tilt data-tilt-max="14" data-tilt-speed="350" data-tilt-glare data-tilt-max-glare="0.35" class="relative w-48 h-48 sm:w-60 sm:h-60 rounded-2xl overflow-hidden border-2 border-gold-500/50 bg-cyber-900 shadow-2xl">
+                <div data-tilt data-tilt-max="10" data-tilt-speed="350" data-tilt-glare data-tilt-max-glare="0.3" class="relative w-44 h-44 sm:w-60 sm:h-60 rounded-2xl overflow-hidden border-2 border-gold-500/50 bg-cyber-900 shadow-2xl">
                     <img src="card.png" alt="Gaurav Sinha" class="w-full h-full object-cover" onerror="this.onerror=null; this.src='https://placehold.co/300x300/0c0c10/d4af37?text=Gaurav+Sinha';">
                 </div>
             </div>
-            <div class="md:col-span-7 space-y-4">
+            <div class="md:col-span-7 space-y-3 sm:space-y-4">
                 <span class="text-[10px] uppercase tracking-widest text-gold-400 font-bold px-3 py-1 rounded-full glass-3d">About My Work</span>
-                <h2 class="font-heading font-extrabold text-2xl sm:text-3xl text-white">GAURAVEDITZ09</h2>
+                <h2 class="font-heading font-extrabold text-xl sm:text-3xl text-white">GAURAVEDITZ09</h2>
                 <p class="text-slate-300 text-xs sm:text-sm leading-relaxed font-light">
                     "I provide professional <strong>website designing and publishing on Google</strong>, custom poster designs, promotional banners, and social-media creatives for all types of businesses, cafes, shops, and schools."
                 </p>
@@ -605,8 +616,8 @@
     </section>
 
     <!-- Interactive Quick Project Booking & Contact Section (WhatsApp + Gmail) -->
-    <section id="contact" class="py-16 px-4 max-w-3xl mx-auto z-10 relative" data-aos="fade-up">
-        <div class="glass-3d rounded-3xl p-6 sm:p-8 text-center relative overflow-hidden shadow-3d-ultra space-y-5">
+    <section id="contact" class="py-12 sm:py-16 px-4 max-w-3xl mx-auto z-10 relative" data-aos="fade-up">
+        <div class="glass-3d rounded-3xl p-5 sm:p-8 text-center relative overflow-hidden shadow-3d-ultra space-y-4 sm:space-y-5">
             <span class="text-[10px] uppercase tracking-widest text-gold-400 font-bold px-3 py-1 rounded-full glass-3d">Instant Inquiry</span>
             <h2 class="font-heading font-black text-2xl sm:text-4xl text-white">
                 Ready to build something <span class="gold-3d-title">legendary?</span>
@@ -646,24 +657,24 @@
                 </div>
             </form>
 
-            <div class="pt-3 border-t border-gold-500/15 flex flex-wrap items-center justify-center gap-3">
-                <a href="https://instagram.com/gaurav_editz09" target="_blank" class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-purple-600 via-pink-600 to-amber-500 text-white font-bold text-xs shadow-lg flex items-center gap-2 active:scale-95 transition-transform"><i class="fa-brands fa-instagram"></i><span>Instagram</span></a>
-                <a href="mailto:gs09sinhagaurav@gmail.com" class="px-5 py-2.5 rounded-xl glass-3d border border-gold-500/40 text-gold-300 font-bold text-xs shadow-lg flex items-center gap-2 active:scale-95 transition-transform"><i class="fa-solid fa-envelope"></i><span>Direct Gmail</span></a>
-                <a href="https://wa.me/919122744923?text=Hi%20Gaurav,%20I%20want%20to%20discuss%20a%20project." target="_blank" class="px-5 py-2.5 rounded-xl bg-emerald-600 text-white font-bold text-xs shadow-lg flex items-center gap-2 active:scale-95 transition-transform"><i class="fa-brands fa-whatsapp"></i><span>Direct Chat</span></a>
+            <div class="pt-3 border-t border-gold-500/15 flex flex-wrap items-center justify-center gap-2.5 sm:gap-3">
+                <a href="https://instagram.com/gaurav_editz09" target="_blank" class="px-4 sm:px-5 py-2.5 rounded-xl bg-gradient-to-r from-purple-600 via-pink-600 to-amber-500 text-white font-bold text-xs shadow-lg flex items-center gap-2 active:scale-95 transition-transform"><i class="fa-brands fa-instagram"></i><span>Instagram</span></a>
+                <a href="mailto:gs09sinhagaurav@gmail.com" class="px-4 sm:px-5 py-2.5 rounded-xl glass-3d border border-gold-500/40 text-gold-300 font-bold text-xs shadow-lg flex items-center gap-2 active:scale-95 transition-transform"><i class="fa-solid fa-envelope"></i><span>Direct Gmail</span></a>
+                <a href="https://wa.me/919122744923?text=Hi%20Gaurav,%20I%20want%20to%20discuss%20a%20project." target="_blank" class="px-4 sm:px-5 py-2.5 rounded-xl bg-emerald-600 text-white font-bold text-xs shadow-lg flex items-center gap-2 active:scale-95 transition-transform"><i class="fa-brands fa-whatsapp"></i><span>Direct Chat</span></a>
             </div>
         </div>
     </section>
 
     <!-- Footer with Contact Info & One-Tap Copy -->
-    <footer class="bg-cyber-900/90 backdrop-blur-md border-t border-gold-500/20 py-8 px-4 text-center text-xs text-slate-400 space-y-3 z-10 relative">
-        <div class="flex flex-wrap justify-center items-center gap-4 sm:gap-8 text-slate-300 font-medium">
-            <div class="inline-flex items-center gap-2">
+    <footer class="bg-cyber-900/90 backdrop-blur-md border-t border-gold-500/20 py-7 sm:py-8 px-4 text-center text-xs text-slate-400 space-y-3 z-10 relative">
+        <div class="flex flex-col sm:flex-row flex-wrap justify-center items-center gap-3 sm:gap-8 text-slate-300 font-medium">
+            <div class="inline-flex items-center gap-2 break-all">
                 <a href="mailto:gs09sinhagaurav@gmail.com" class="hover:text-gold-400 transition-colors"><i class="fa-solid fa-envelope mr-1.5 text-gold-400"></i> gs09sinhagaurav@gmail.com</a>
-                <button onclick="copyText('gs09sinhagaurav@gmail.com', 'Email copied!')" class="text-[10px] px-2 py-0.5 rounded bg-gold-500/15 text-gold-300 border border-gold-500/30 hover:bg-gold-500/25 active:scale-90" title="Copy Email"><i class="fa-regular fa-copy"></i></button>
+                <button onclick="copyText('gs09sinhagaurav@gmail.com', 'Email copied!')" class="text-[10px] px-2 py-0.5 rounded bg-gold-500/15 text-gold-300 border border-gold-500/30 hover:bg-gold-500/25 active:scale-90 shrink-0" title="Copy Email"><i class="fa-regular fa-copy"></i></button>
             </div>
             <div class="inline-flex items-center gap-2">
                 <a href="tel:9122744923" class="hover:text-gold-400 transition-colors"><i class="fa-solid fa-phone mr-1.5 text-gold-400"></i> +91 9122744923</a>
-                <button onclick="copyText('9122744923', 'Phone number copied!')" class="text-[10px] px-2 py-0.5 rounded bg-gold-500/15 text-gold-300 border border-gold-500/30 hover:bg-gold-500/25 active:scale-90" title="Copy Number"><i class="fa-regular fa-copy"></i></button>
+                <button onclick="copyText('9122744923', 'Phone number copied!')" class="text-[10px] px-2 py-0.5 rounded bg-gold-500/15 text-gold-300 border border-gold-500/30 hover:bg-gold-500/25 active:scale-90 shrink-0" title="Copy Number"><i class="fa-regular fa-copy"></i></button>
             </div>
             <a href="https://instagram.com/gaurav_editz09" target="_blank" class="hover:text-gold-400 transition-colors"><i class="fa-brands fa-instagram mr-1.5 text-gold-400"></i> @gaurav_editz09</a>
         </div>
@@ -678,7 +689,7 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js"></script>
     
     <script>
-        AOS.init({ once: true, offset: 40, duration: 800 });
+        AOS.init({ once: true, offset: 30, duration: 750 });
 
         // Top Gold Scroll Progress Bar & Back to Top Toggle
         const progressBar = document.getElementById('scroll-progress');
@@ -704,36 +715,34 @@
         const container = document.getElementById('three-canvas-container');
         const scene = new THREE.Scene();
         const camera = new THREE.PerspectiveCamera(60, window.innerWidth / window.innerHeight, 0.1, 1000);
-        camera.position.z = 28;
+        camera.position.z = window.innerWidth < 600 ? 32 : 28;
 
         const renderer = new THREE.WebGLRenderer({ alpha: true, antialias: true });
         renderer.setSize(window.innerWidth, window.innerHeight);
         renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
         container.appendChild(renderer.domElement);
 
-        // 1. Center 3D Golden Geometric Wireframe Torus Knot
-        const knotGeo = new THREE.TorusKnotGeometry(7.5, 1.8, 120, 16);
+        const knotGeo = new THREE.TorusKnotGeometry(7.2, 1.7, 110, 16);
         const knotMat = new THREE.MeshBasicMaterial({
             color: 0xd4af37,
             wireframe: true,
             transparent: true,
-            opacity: 0.15
+            opacity: 0.14
         });
         const torusKnot = new THREE.Mesh(knotGeo, knotMat);
         scene.add(torusKnot);
 
-        // 2. Dual 3D Orbital Rings
-        const ringGeo = new THREE.TorusGeometry(13, 0.08, 16, 100);
+        const ringGeo = new THREE.TorusGeometry(12.5, 0.08, 16, 100);
         const ringMat = new THREE.MeshBasicMaterial({
             color: 0xfde047,
             transparent: true,
-            opacity: 0.24
+            opacity: 0.22
         });
         const orbitalRing = new THREE.Mesh(ringGeo, ringMat);
         orbitalRing.rotation.x = Math.PI / 3;
         scene.add(orbitalRing);
 
-        const outerRingGeo = new THREE.TorusGeometry(16.5, 0.04, 12, 100);
+        const outerRingGeo = new THREE.TorusGeometry(16, 0.04, 12, 100);
         const outerRingMat = new THREE.MeshBasicMaterial({
             color: 0xd4af37,
             transparent: true,
@@ -743,9 +752,8 @@
         outerRing.rotation.y = Math.PI / 4;
         scene.add(outerRing);
 
-        // 3. 3D Floating Gold Dust Particles
         const particlesGeo = new THREE.BufferGeometry();
-        const particleCount = window.innerWidth < 600 ? 180 : 350;
+        const particleCount = window.innerWidth < 600 ? 150 : 320;
         const posArray = new Float32Array(particleCount * 3);
         for (let i = 0; i < particleCount * 3; i++) {
             posArray[i] = (Math.random() - 0.5) * 65;
@@ -766,17 +774,18 @@
 
         window.addEventListener('scroll', () => { scrollY = window.scrollY; }, { passive: true });
         window.addEventListener('mousemove', (e) => {
-            targetX = (e.clientX / window.innerWidth - 0.5) * 1.5;
-            targetY = (e.clientY / window.innerHeight - 0.5) * 1.5;
+            targetX = (e.clientX / window.innerWidth - 0.5) * 1.4;
+            targetY = (e.clientY / window.innerHeight - 0.5) * 1.4;
         }, { passive: true });
         window.addEventListener('touchmove', (e) => {
             if (e.touches.length > 0) {
-                targetX = (e.touches[0].clientX / window.innerWidth - 0.5) * 1.5;
-                targetY = (e.touches[0].clientY / window.innerHeight - 0.5) * 1.5;
+                targetX = (e.touches[0].clientX / window.innerWidth - 0.5) * 1.4;
+                targetY = (e.touches[0].clientY / window.innerHeight - 0.5) * 1.4;
             }
         }, { passive: true });
         window.addEventListener('resize', () => {
             camera.aspect = window.innerWidth / window.innerHeight;
+            camera.position.z = window.innerWidth < 600 ? 32 : 28;
             camera.updateProjectionMatrix();
             renderer.setSize(window.innerWidth, window.innerHeight);
         });
@@ -796,8 +805,8 @@
             particleMesh.rotation.y += 0.0008;
             particleMesh.rotation.x = scrollY * 0.0004;
 
-            camera.position.x += (targetX * 3 - camera.position.x) * 0.05;
-            camera.position.y += (-targetY * 3 - camera.position.y) * 0.05;
+            camera.position.x += (targetX * 2.5 - camera.position.x) * 0.05;
+            camera.position.y += (-targetY * 2.5 - camera.position.y) * 0.05;
             camera.lookAt(scene.position);
 
             renderer.render(scene, camera);
@@ -851,7 +860,6 @@
             if (e.target === videoModal) closeVideoPopup();
         });
 
-        // Select Service from Card & Scroll to Inquiry
         function selectServiceAndScroll(serviceName) {
             const selectEl = document.getElementById('inquiry-service');
             if (selectEl) {
@@ -860,7 +868,6 @@
             document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
         }
 
-        // Send Project Inquiry to WhatsApp
         function sendProjectInquiry(e) {
             e.preventDefault();
             const service = document.getElementById('inquiry-service').value;
@@ -869,7 +876,6 @@
             window.open(`https://wa.me/919122744923?text=${encodeURIComponent(msg)}`, '_blank');
         }
 
-        // Send Project Inquiry via Gmail
         function sendGmailInquiry() {
             const service = document.getElementById('inquiry-service').value;
             const clientInput = document.getElementById('inquiry-client');
@@ -885,7 +891,6 @@
             window.open(gmailUrl, '_blank');
         }
 
-        // Review Submission
         function submitReview(e) {
             e.preventDefault();
             const name = document.getElementById('review-name').value;
@@ -894,7 +899,6 @@
             window.open(url, '_blank');
         }
 
-        // One-Tap Copy Toast
         function copyText(text, label) {
             navigator.clipboard.writeText(text).then(() => {
                 const toast = document.getElementById('copy-toast');
@@ -908,7 +912,6 @@
             });
         }
 
-        // Sliders Logic
         const sliders = [
             { trackId: 'slider-track-1', containerId: 'slider-container-1', current: 0 },
             { trackId: 'slider-track-2', containerId: 'slider-container-2', current: 0 },
