@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
-    <title>GAURAVEDITZ09 | 3D Creative & Web Studio</title>
+    <title>GAURAVEDITZ09 | Realistic 3D Creative & Web Studio</title>
     <meta name="description" content="Portfolio of Gaurav Sinha (GAURAVEDITZ09) - Certified Web Developer, Graphic Designer and Voiceover Services based in Purnea, Bihar.">
     
     <!-- Favicon / Browser Tab Photo -->
@@ -74,8 +74,8 @@
                         heading: ['Outfit', 'sans-serif'],
                     },
                     boxShadow: {
-                        'neon-gold': '0 0 30px rgba(212, 175, 55, 0.3)',
-                        '3d-ultra': '0 20px 45px -12px rgba(0, 0, 0, 0.95), 0 0 22px rgba(212, 175, 55, 0.16)'
+                        'neon-gold': '0 0 32px rgba(212, 175, 55, 0.35)',
+                        '3d-ultra': '0 24px 50px -12px rgba(0, 0, 0, 0.96), 0 0 26px rgba(212, 175, 55, 0.2)'
                     }
                 }
             }
@@ -103,23 +103,23 @@
             height: 3px;
             width: 0%;
             background: linear-gradient(90deg, #9a7612, #fde047, #ffffff, #d4af37);
-            box-shadow: 0 0 12px rgba(253, 224, 71, 0.8);
+            box-shadow: 0 0 12px rgba(253, 224, 71, 0.85);
             z-index: 60;
             transition: width 0.08s linear;
         }
 
         .perspective-container {
-            perspective: 1200px;
+            perspective: 1300px;
         }
 
-        /* Ultra 3D Holographic Glass Card */
+        /* Ultra Realistic 3D Glass Card */
         .glass-3d {
-            background: linear-gradient(145deg, rgba(22, 22, 32, 0.82) 0%, rgba(8, 8, 12, 0.92) 100%);
-            backdrop-filter: blur(16px);
-            -webkit-backdrop-filter: blur(16px);
-            border: 1px solid rgba(212, 175, 55, 0.24);
-            border-top: 1px solid rgba(254, 240, 138, 0.42);
-            border-left: 1px solid rgba(254, 240, 138, 0.22);
+            background: linear-gradient(145deg, rgba(24, 24, 36, 0.82) 0%, rgba(8, 8, 12, 0.94) 100%);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            border: 1px solid rgba(212, 175, 55, 0.26);
+            border-top: 1px solid rgba(254, 240, 138, 0.48);
+            border-left: 1px solid rgba(254, 240, 138, 0.24);
             transform-style: preserve-3d;
             position: relative;
             overflow: hidden;
@@ -134,7 +134,7 @@
             left: -150%;
             width: 85%;
             height: 100%;
-            background: linear-gradient(to right, transparent, rgba(254, 240, 138, 0.14), transparent);
+            background: linear-gradient(to right, transparent, rgba(254, 240, 138, 0.16), transparent);
             transform: skewX(-25deg);
             transition: left 0.75s ease;
             pointer-events: none;
@@ -144,11 +144,17 @@
             left: 185%;
         }
         .glass-3d:hover {
-            border-color: rgba(253, 224, 71, 0.72);
-            box-shadow: 0 22px 45px rgba(0, 0, 0, 0.92), 0 0 32px rgba(212, 175, 55, 0.25);
+            border-color: rgba(253, 224, 71, 0.78);
+            box-shadow: 0 24px 48px rgba(0, 0, 0, 0.95), 0 0 36px rgba(212, 175, 55, 0.28);
         }
 
-        /* 3D Extruded Inner Layers (Balanced for mobile & desktop) */
+        /* Offline / No-Network Safe Video Card Backdrop */
+        .reel-fallback-bg {
+            background: radial-gradient(circle at 50% 35%, rgba(212, 175, 55, 0.22) 0%, rgba(12, 12, 18, 0.96) 72%),
+                        linear-gradient(160deg, #151520 0%, #060608 100%);
+        }
+
+        /* 3D Extruded Inner Layers */
         .pop-3d-high { transform: translateZ(16px); }
         .pop-3d { transform: translateZ(12px); }
         .pop-3d-subtle { transform: translateZ(8px); }
@@ -212,7 +218,7 @@
         <span id="copy-toast-text">Copied to clipboard!</span>
     </div>
 
-    <!-- REAL 3D WEBGL SCENE CANVAS -->
+    <!-- REALISTIC 3D WEBGL SCENE CANVAS -->
     <div id="three-canvas-container" class="fixed inset-0 w-full h-full pointer-events-none z-0"></div>
 
     <!-- Vignette Overlay -->
@@ -247,13 +253,13 @@
         </div>
     </header>
 
-    <!-- 3D Hero Section (Screen-Fit Optimized for Mobile & Desktop) -->
+    <!-- 3D Hero Section -->
     <section class="relative min-h-[78vh] sm:min-h-[84vh] flex items-center justify-center pt-24 sm:pt-28 pb-10 px-4 text-center z-10 perspective-container">
         <div class="w-full max-w-3xl mx-auto space-y-5 sm:space-y-6 relative" data-aos="zoom-out-up" data-aos-duration="900">
             
             <!-- Levitating 3D Pill -->
             <div class="inline-flex items-center gap-2 px-3.5 sm:px-4 py-1.5 rounded-full glass-3d text-[9px] sm:text-[10px] font-bold text-gold-300 uppercase tracking-widest shadow-neon-gold levitate">
-                <span class="w-2 h-2 rounded-full bg-gold-400 badge-pulse"></span> Certified Web Developer & 3D Studio
+                <span class="w-2 h-2 rounded-full bg-gold-400 badge-pulse"></span> Certified Web Developer & Realistic 3D Studio
             </div>
 
             <!-- 3D Extruded Brand Title -->
@@ -291,7 +297,7 @@
                 </a>
             </div>
 
-            <!-- Quick Jump Navigation Pills (Mobile Scroll Friendly) -->
+            <!-- Quick Jump Navigation Pills -->
             <div class="pt-3 sm:pt-4 w-full">
                 <div class="flex items-center justify-start sm:justify-center gap-2 overflow-x-auto no-scrollbar pb-2 px-1">
                     <a href="#certification" class="shrink-0 px-3.5 py-1.5 rounded-full glass-3d text-[10px] font-bold text-gold-300 uppercase tracking-wider hover:border-gold-400"><i class="fa-solid fa-award mr-1"></i> Degrees</a>
@@ -504,7 +510,7 @@
         </div>
     </section>
 
-    <!-- 5. PORTRAIT VOICEOVER ADS -->
+    <!-- 5. PORTRAIT VOICEOVER ADS (NO-NETWORK SAFE POSTER + PLAY POPUP) -->
     <section id="voiceover" class="py-12 sm:py-16 px-4 max-w-7xl mx-auto z-10 relative" data-aos="fade-up">
         <div class="mb-6 sm:mb-8 text-center space-y-1">
             <h2 class="font-heading font-extrabold text-xl sm:text-3xl text-white">PORTRAIT VOICEOVER ADS</h2>
@@ -512,16 +518,136 @@
         </div>
 
         <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-3 sm:gap-3.5">
-            <div class="glass-3d rounded-2xl p-1.5 sm:p-2 cursor-pointer group shadow-3d-ultra" onclick="openVideoPopup('v0.mp4', 'Voiceover Ad - v0')"><div class="aspect-[9/16] rounded-xl overflow-hidden bg-cyber-950 relative flex items-center justify-center"><video class="w-full h-full object-cover pointer-events-none" autoplay muted loop playsinline preload="metadata"><source src="v0.mp4" type="video/mp4"></video><div class="absolute inset-0 bg-black/25 flex items-center justify-center"><div class="w-9 h-9 rounded-full bg-gradient-to-tr from-gold-600 to-gold-300 text-cyber-950 flex items-center justify-center shadow-neon-gold group-hover:scale-110 transition-transform"><i class="fa-solid fa-play text-xs ml-0.5"></i></div></div></div></div>
-            <div class="glass-3d rounded-2xl p-1.5 sm:p-2 cursor-pointer group shadow-3d-ultra" onclick="openVideoPopup('v1.mp4', 'Voiceover Ad - v1')"><div class="aspect-[9/16] rounded-xl overflow-hidden bg-cyber-950 relative flex items-center justify-center"><video class="w-full h-full object-cover pointer-events-none" autoplay muted loop playsinline preload="metadata"><source src="v1.mp4" type="video/mp4"></video><div class="absolute inset-0 bg-black/25 flex items-center justify-center"><div class="w-9 h-9 rounded-full bg-gradient-to-tr from-gold-600 to-gold-300 text-cyber-950 flex items-center justify-center shadow-neon-gold group-hover:scale-110 transition-transform"><i class="fa-solid fa-play text-xs ml-0.5"></i></div></div></div></div>
-            <div class="glass-3d rounded-2xl p-1.5 sm:p-2 cursor-pointer group shadow-3d-ultra" onclick="openVideoPopup('v2.mp4', 'Voiceover Ad - v2')"><div class="aspect-[9/16] rounded-xl overflow-hidden bg-cyber-950 relative flex items-center justify-center"><video class="w-full h-full object-cover pointer-events-none" autoplay muted loop playsinline preload="metadata"><source src="v2.mp4" type="video/mp4"></video><div class="absolute inset-0 bg-black/25 flex items-center justify-center"><div class="w-9 h-9 rounded-full bg-gradient-to-tr from-gold-600 to-gold-300 text-cyber-950 flex items-center justify-center shadow-neon-gold group-hover:scale-110 transition-transform"><i class="fa-solid fa-play text-xs ml-0.5"></i></div></div></div></div>
-            <div class="glass-3d rounded-2xl p-1.5 sm:p-2 cursor-pointer group shadow-3d-ultra" onclick="openVideoPopup('v3.mp4', 'Voiceover Ad - v3')"><div class="aspect-[9/16] rounded-xl overflow-hidden bg-cyber-950 relative flex items-center justify-center"><video class="w-full h-full object-cover pointer-events-none" autoplay muted loop playsinline preload="metadata"><source src="v3.mp4" type="video/mp4"></video><div class="absolute inset-0 bg-black/25 flex items-center justify-center"><div class="w-9 h-9 rounded-full bg-gradient-to-tr from-gold-600 to-gold-300 text-cyber-950 flex items-center justify-center shadow-neon-gold group-hover:scale-110 transition-transform"><i class="fa-solid fa-play text-xs ml-0.5"></i></div></div></div></div>
-            <div class="glass-3d rounded-2xl p-1.5 sm:p-2 cursor-pointer group shadow-3d-ultra" onclick="openVideoPopup('v4.mp4', 'Voiceover Ad - v4')"><div class="aspect-[9/16] rounded-xl overflow-hidden bg-cyber-950 relative flex items-center justify-center"><video class="w-full h-full object-cover pointer-events-none" autoplay muted loop playsinline preload="metadata"><source src="v4.mp4" type="video/mp4"></video><div class="absolute inset-0 bg-black/25 flex items-center justify-center"><div class="w-9 h-9 rounded-full bg-gradient-to-tr from-gold-600 to-gold-300 text-cyber-950 flex items-center justify-center shadow-neon-gold group-hover:scale-110 transition-transform"><i class="fa-solid fa-play text-xs ml-0.5"></i></div></div></div></div>
-            <div class="glass-3d rounded-2xl p-1.5 sm:p-2 cursor-pointer group shadow-3d-ultra" onclick="openVideoPopup('v5.mp4', 'Voiceover Ad - v5')"><div class="aspect-[9/16] rounded-xl overflow-hidden bg-cyber-950 relative flex items-center justify-center"><video class="w-full h-full object-cover pointer-events-none" autoplay muted loop playsinline preload="metadata"><source src="v5.mp4" type="video/mp4"></video><div class="absolute inset-0 bg-black/25 flex items-center justify-center"><div class="w-9 h-9 rounded-full bg-gradient-to-tr from-gold-600 to-gold-300 text-cyber-950 flex items-center justify-center shadow-neon-gold group-hover:scale-110 transition-transform"><i class="fa-solid fa-play text-xs ml-0.5"></i></div></div></div></div>
-            <div class="glass-3d rounded-2xl p-1.5 sm:p-2 cursor-pointer group shadow-3d-ultra" onclick="openVideoPopup('v6.mp4', 'Voiceover Ad - v6')"><div class="aspect-[9/16] rounded-xl overflow-hidden bg-cyber-950 relative flex items-center justify-center"><video class="w-full h-full object-cover pointer-events-none" autoplay muted loop playsinline preload="metadata"><source src="v6.mp4" type="video/mp4"></video><div class="absolute inset-0 bg-black/25 flex items-center justify-center"><div class="w-9 h-9 rounded-full bg-gradient-to-tr from-gold-600 to-gold-300 text-cyber-950 flex items-center justify-center shadow-neon-gold group-hover:scale-110 transition-transform"><i class="fa-solid fa-play text-xs ml-0.5"></i></div></div></div></div>
-            <div class="glass-3d rounded-2xl p-1.5 sm:p-2 cursor-pointer group shadow-3d-ultra" onclick="openVideoPopup('v7.mp4', 'Voiceover Ad - v7')"><div class="aspect-[9/16] rounded-xl overflow-hidden bg-cyber-950 relative flex items-center justify-center"><video class="w-full h-full object-cover pointer-events-none" autoplay muted loop playsinline preload="metadata"><source src="v7.mp4" type="video/mp4"></video><div class="absolute inset-0 bg-black/25 flex items-center justify-center"><div class="w-9 h-9 rounded-full bg-gradient-to-tr from-gold-600 to-gold-300 text-cyber-950 flex items-center justify-center shadow-neon-gold group-hover:scale-110 transition-transform"><i class="fa-solid fa-play text-xs ml-0.5"></i></div></div></div></div>
-            <div class="glass-3d rounded-2xl p-1.5 sm:p-2 cursor-pointer group shadow-3d-ultra" onclick="openVideoPopup('v8.mp4', 'Voiceover Ad - v8')"><div class="aspect-[9/16] rounded-xl overflow-hidden bg-cyber-950 relative flex items-center justify-center"><video class="w-full h-full object-cover pointer-events-none" autoplay muted loop playsinline preload="metadata"><source src="v8.mp4" type="video/mp4"></video><div class="absolute inset-0 bg-black/25 flex items-center justify-center"><div class="w-9 h-9 rounded-full bg-gradient-to-tr from-gold-600 to-gold-300 text-cyber-950 flex items-center justify-center shadow-neon-gold group-hover:scale-110 transition-transform"><i class="fa-solid fa-play text-xs ml-0.5"></i></div></div></div></div>
-            <div class="glass-3d rounded-2xl p-1.5 sm:p-2 cursor-pointer group shadow-3d-ultra" onclick="openVideoPopup('v9.mp4', 'Voiceover Ad - v9')"><div class="aspect-[9/16] rounded-xl overflow-hidden bg-cyber-950 relative flex items-center justify-center"><video class="w-full h-full object-cover pointer-events-none" autoplay muted loop playsinline preload="metadata"><source src="v9.mp4" type="video/mp4"></video><div class="absolute inset-0 bg-black/25 flex items-center justify-center"><div class="w-9 h-9 rounded-full bg-gradient-to-tr from-gold-600 to-gold-300 text-cyber-950 flex items-center justify-center shadow-neon-gold group-hover:scale-110 transition-transform"><i class="fa-solid fa-play text-xs ml-0.5"></i></div></div></div></div>
+            <!-- v0 -->
+            <div class="glass-3d rounded-2xl p-1.5 sm:p-2 cursor-pointer group shadow-3d-ultra" onclick="openVideoPopup('v0.mp4', 'Voiceover Ad - v0')">
+                <div class="aspect-[9/16] rounded-xl overflow-hidden reel-fallback-bg relative flex flex-col items-center justify-center p-3 text-center border border-gold-500/20">
+                    <video class="w-full h-full object-cover pointer-events-none relative z-10" autoplay muted loop playsinline preload="none" onerror="this.style.display='none';"></video>
+                    <div class="absolute inset-0 flex flex-col items-center justify-center gap-2 z-0">
+                        <span class="text-[10px] font-extrabold tracking-widest text-gold-400/80 uppercase">REEL V0</span>
+                        <span class="text-[9px] text-slate-400">Studio Voiceover</span>
+                    </div>
+                    <div class="absolute inset-0 bg-black/20 flex items-center justify-center z-20">
+                        <div class="w-10 h-10 rounded-full bg-gradient-to-tr from-gold-600 to-gold-300 text-cyber-950 flex items-center justify-center shadow-neon-gold group-hover:scale-110 transition-transform"><i class="fa-solid fa-play text-xs ml-0.5"></i></div>
+                    </div>
+                </div>
+            </div>
+            <!-- v1 -->
+            <div class="glass-3d rounded-2xl p-1.5 sm:p-2 cursor-pointer group shadow-3d-ultra" onclick="openVideoPopup('v1.mp4', 'Voiceover Ad - v1')">
+                <div class="aspect-[9/16] rounded-xl overflow-hidden reel-fallback-bg relative flex flex-col items-center justify-center p-3 text-center border border-gold-500/20">
+                    <video class="w-full h-full object-cover pointer-events-none relative z-10" autoplay muted loop playsinline preload="none" onerror="this.style.display='none';"></video>
+                    <div class="absolute inset-0 flex flex-col items-center justify-center gap-2 z-0">
+                        <span class="text-[10px] font-extrabold tracking-widest text-gold-400/80 uppercase">REEL V1</span>
+                        <span class="text-[9px] text-slate-400">Studio Voiceover</span>
+                    </div>
+                    <div class="absolute inset-0 bg-black/20 flex items-center justify-center z-20">
+                        <div class="w-10 h-10 rounded-full bg-gradient-to-tr from-gold-600 to-gold-300 text-cyber-950 flex items-center justify-center shadow-neon-gold group-hover:scale-110 transition-transform"><i class="fa-solid fa-play text-xs ml-0.5"></i></div>
+                    </div>
+                </div>
+            </div>
+            <!-- v2 -->
+            <div class="glass-3d rounded-2xl p-1.5 sm:p-2 cursor-pointer group shadow-3d-ultra" onclick="openVideoPopup('v2.mp4', 'Voiceover Ad - v2')">
+                <div class="aspect-[9/16] rounded-xl overflow-hidden reel-fallback-bg relative flex flex-col items-center justify-center p-3 text-center border border-gold-500/20">
+                    <video class="w-full h-full object-cover pointer-events-none relative z-10" autoplay muted loop playsinline preload="none" onerror="this.style.display='none';"></video>
+                    <div class="absolute inset-0 flex flex-col items-center justify-center gap-2 z-0">
+                        <span class="text-[10px] font-extrabold tracking-widest text-gold-400/80 uppercase">REEL V2</span>
+                        <span class="text-[9px] text-slate-400">Studio Voiceover</span>
+                    </div>
+                    <div class="absolute inset-0 bg-black/20 flex items-center justify-center z-20">
+                        <div class="w-10 h-10 rounded-full bg-gradient-to-tr from-gold-600 to-gold-300 text-cyber-950 flex items-center justify-center shadow-neon-gold group-hover:scale-110 transition-transform"><i class="fa-solid fa-play text-xs ml-0.5"></i></div>
+                    </div>
+                </div>
+            </div>
+            <!-- v3 -->
+            <div class="glass-3d rounded-2xl p-1.5 sm:p-2 cursor-pointer group shadow-3d-ultra" onclick="openVideoPopup('v3.mp4', 'Voiceover Ad - v3')">
+                <div class="aspect-[9/16] rounded-xl overflow-hidden reel-fallback-bg relative flex flex-col items-center justify-center p-3 text-center border border-gold-500/20">
+                    <video class="w-full h-full object-cover pointer-events-none relative z-10" autoplay muted loop playsinline preload="none" onerror="this.style.display='none';"></video>
+                    <div class="absolute inset-0 flex flex-col items-center justify-center gap-2 z-0">
+                        <span class="text-[10px] font-extrabold tracking-widest text-gold-400/80 uppercase">REEL V3</span>
+                        <span class="text-[9px] text-slate-400">Studio Voiceover</span>
+                    </div>
+                    <div class="absolute inset-0 bg-black/20 flex items-center justify-center z-20">
+                        <div class="w-10 h-10 rounded-full bg-gradient-to-tr from-gold-600 to-gold-300 text-cyber-950 flex items-center justify-center shadow-neon-gold group-hover:scale-110 transition-transform"><i class="fa-solid fa-play text-xs ml-0.5"></i></div>
+                    </div>
+                </div>
+            </div>
+            <!-- v4 -->
+            <div class="glass-3d rounded-2xl p-1.5 sm:p-2 cursor-pointer group shadow-3d-ultra" onclick="openVideoPopup('v4.mp4', 'Voiceover Ad - v4')">
+                <div class="aspect-[9/16] rounded-xl overflow-hidden reel-fallback-bg relative flex flex-col items-center justify-center p-3 text-center border border-gold-500/20">
+                    <video class="w-full h-full object-cover pointer-events-none relative z-10" autoplay muted loop playsinline preload="none" onerror="this.style.display='none';"></video>
+                    <div class="absolute inset-0 flex flex-col items-center justify-center gap-2 z-0">
+                        <span class="text-[10px] font-extrabold tracking-widest text-gold-400/80 uppercase">REEL V4</span>
+                        <span class="text-[9px] text-slate-400">Studio Voiceover</span>
+                    </div>
+                    <div class="absolute inset-0 bg-black/20 flex items-center justify-center z-20">
+                        <div class="w-10 h-10 rounded-full bg-gradient-to-tr from-gold-600 to-gold-300 text-cyber-950 flex items-center justify-center shadow-neon-gold group-hover:scale-110 transition-transform"><i class="fa-solid fa-play text-xs ml-0.5"></i></div>
+                    </div>
+                </div>
+            </div>
+            <!-- v5 -->
+            <div class="glass-3d rounded-2xl p-1.5 sm:p-2 cursor-pointer group shadow-3d-ultra" onclick="openVideoPopup('v5.mp4', 'Voiceover Ad - v5')">
+                <div class="aspect-[9/16] rounded-xl overflow-hidden reel-fallback-bg relative flex flex-col items-center justify-center p-3 text-center border border-gold-500/20">
+                    <video class="w-full h-full object-cover pointer-events-none relative z-10" autoplay muted loop playsinline preload="none" onerror="this.style.display='none';"></video>
+                    <div class="absolute inset-0 flex flex-col items-center justify-center gap-2 z-0">
+                        <span class="text-[10px] font-extrabold tracking-widest text-gold-400/80 uppercase">REEL V5</span>
+                        <span class="text-[9px] text-slate-400">Studio Voiceover</span>
+                    </div>
+                    <div class="absolute inset-0 bg-black/20 flex items-center justify-center z-20">
+                        <div class="w-10 h-10 rounded-full bg-gradient-to-tr from-gold-600 to-gold-300 text-cyber-950 flex items-center justify-center shadow-neon-gold group-hover:scale-110 transition-transform"><i class="fa-solid fa-play text-xs ml-0.5"></i></div>
+                    </div>
+                </div>
+            </div>
+            <!-- v6 -->
+            <div class="glass-3d rounded-2xl p-1.5 sm:p-2 cursor-pointer group shadow-3d-ultra" onclick="openVideoPopup('v6.mp4', 'Voiceover Ad - v6')">
+                <div class="aspect-[9/16] rounded-xl overflow-hidden reel-fallback-bg relative flex flex-col items-center justify-center p-3 text-center border border-gold-500/20">
+                    <video class="w-full h-full object-cover pointer-events-none relative z-10" autoplay muted loop playsinline preload="none" onerror="this.style.display='none';"></video>
+                    <div class="absolute inset-0 flex flex-col items-center justify-center gap-2 z-0">
+                        <span class="text-[10px] font-extrabold tracking-widest text-gold-400/80 uppercase">REEL V6</span>
+                        <span class="text-[9px] text-slate-400">Studio Voiceover</span>
+                    </div>
+                    <div class="absolute inset-0 bg-black/20 flex items-center justify-center z-20">
+                        <div class="w-10 h-10 rounded-full bg-gradient-to-tr from-gold-600 to-gold-300 text-cyber-950 flex items-center justify-center shadow-neon-gold group-hover:scale-110 transition-transform"><i class="fa-solid fa-play text-xs ml-0.5"></i></div>
+                    </div>
+                </div>
+            </div>
+            <!-- v7 -->
+            <div class="glass-3d rounded-2xl p-1.5 sm:p-2 cursor-pointer group shadow-3d-ultra" onclick="openVideoPopup('v7.mp4', 'Voiceover Ad - v7')">
+                <div class="aspect-[9/16] rounded-xl overflow-hidden reel-fallback-bg relative flex flex-col items-center justify-center p-3 text-center border border-gold-500/20">
+                    <video class="w-full h-full object-cover pointer-events-none relative z-10" autoplay muted loop playsinline preload="none" onerror="this.style.display='none';"></video>
+                    <div class="absolute inset-0 flex flex-col items-center justify-center gap-2 z-0">
+                        <span class="text-[10px] font-extrabold tracking-widest text-gold-400/80 uppercase">REEL V7</span>
+                        <span class="text-[9px] text-slate-400">Studio Voiceover</span>
+                    </div>
+                    <div class="absolute inset-0 bg-black/20 flex items-center justify-center z-20">
+                        <div class="w-10 h-10 rounded-full bg-gradient-to-tr from-gold-600 to-gold-300 text-cyber-950 flex items-center justify-center shadow-neon-gold group-hover:scale-110 transition-transform"><i class="fa-solid fa-play text-xs ml-0.5"></i></div>
+                    </div>
+                </div>
+            </div>
+            <!-- v8 -->
+            <div class="glass-3d rounded-2xl p-1.5 sm:p-2 cursor-pointer group shadow-3d-ultra" onclick="openVideoPopup('v8.mp4', 'Voiceover Ad - v8')">
+                <div class="aspect-[9/16] rounded-xl overflow-hidden reel-fallback-bg relative flex flex-col items-center justify-center p-3 text-center border border-gold-500/20">
+                    <video class="w-full h-full object-cover pointer-events-none relative z-10" autoplay muted loop playsinline preload="none" onerror="this.style.display='none';"></video>
+                    <div class="absolute inset-0 flex flex-col items-center justify-center gap-2 z-0">
+                        <span class="text-[10px] font-extrabold tracking-widest text-gold-400/80 uppercase">REEL V8</span>
+                        <span class="text-[9px] text-slate-400">Studio Voiceover</span>
+                    </div>
+                    <div class="absolute inset-0 bg-black/20 flex items-center justify-center z-20">
+                        <div class="w-10 h-10 rounded-full bg-gradient-to-tr from-gold-600 to-gold-300 text-cyber-950 flex items-center justify-center shadow-neon-gold group-hover:scale-110 transition-transform"><i class="fa-solid fa-play text-xs ml-0.5"></i></div>
+                    </div>
+                </div>
+            </div>
+            <!-- v9 -->
+            <div class="glass-3d rounded-2xl p-1.5 sm:p-2 cursor-pointer group shadow-3d-ultra" onclick="openVideoPopup('v9.mp4', 'Voiceover Ad - v9')">
+                <div class="aspect-[9/16] rounded-xl overflow-hidden reel-fallback-bg relative flex flex-col items-center justify-center p-3 text-center border border-gold-500/20">
+                    <video class="w-full h-full object-cover pointer-events-none relative z-10" autoplay muted loop playsinline preload="none" onerror="this.style.display='none';"></video>
+                    <div class="absolute inset-0 flex flex-col items-center justify-center gap-2 z-0">
+                        <span class="text-[10px] font-extrabold tracking-widest text-gold-400/80 uppercase">REEL V9</span>
+                        <span class="text-[9px] text-slate-400">Studio Voiceover</span>
+                    </div>
+                    <div class="absolute inset-0 bg-black/20 flex items-center justify-center z-20">
+                        <div class="w-10 h-10 rounded-full bg-gradient-to-tr from-gold-600 to-gold-300 text-cyber-950 flex items-center justify-center shadow-neon-gold group-hover:scale-110 transition-transform"><i class="fa-solid fa-play text-xs ml-0.5"></i></div>
+                    </div>
+                </div>
+            </div>
         </div>
     </section>
 
@@ -538,12 +664,19 @@
         </div>
     </div>
 
-    <!-- Compact Video Popup Modal -->
+    <!-- Compact Video Popup Modal (With Offline/Network Check) -->
     <div id="video-modal" class="fixed inset-0 z-[65] bg-black/90 backdrop-blur-md hidden items-center justify-center p-3">
-        <div class="relative w-full max-w-[260px] sm:max-w-xs glass-3d rounded-2xl overflow-hidden shadow-2xl p-3">
-            <button onclick="closeVideoPopup()" class="absolute top-4 right-4 z-10 w-7 h-7 rounded-full bg-cyber-950 text-gold-400 border border-gold-500/40 flex items-center justify-center"><i class="fa-solid fa-xmark text-xs"></i></button>
+        <div class="relative w-full max-w-[270px] sm:max-w-xs glass-3d rounded-2xl overflow-hidden shadow-2xl p-3">
+            <button onclick="closeVideoPopup()" class="absolute top-4 right-4 z-30 w-7 h-7 rounded-full bg-cyber-950 text-gold-400 border border-gold-500/40 flex items-center justify-center"><i class="fa-solid fa-xmark text-xs"></i></button>
             <div id="modal-title" class="text-[9px] uppercase tracking-widest font-bold text-gold-400 mb-2 px-1">Voiceover Ad</div>
-            <div class="aspect-[9/16] rounded-xl overflow-hidden bg-cyber-950 relative"><video id="modal-video" controls autoplay class="w-full h-full object-cover"><source src="" type="video/mp4"></video></div>
+            <div class="aspect-[9/16] rounded-xl overflow-hidden reel-fallback-bg relative flex items-center justify-center">
+                <video id="modal-video" controls autoplay playsinline class="w-full h-full object-cover relative z-10" onerror="showVideoNetNotice()"></video>
+                <div id="video-net-notice" class="hidden absolute inset-0 z-20 flex-col items-center justify-center p-4 text-center bg-cyber-950/90 space-y-2">
+                    <i class="fa-solid fa-wifi text-gold-400 text-xl"></i>
+                    <p class="text-[11px] text-slate-200 font-semibold">Network slow ya disconnected hai</p>
+                    <p class="text-[10px] text-slate-400">Internet connect karke dobara tap karein.</p>
+                </div>
+            </div>
         </div>
     </div>
 
@@ -690,7 +823,7 @@
         <p class="text-slate-500 text-[11px]">© 2026 GAURAVEDITZ09. All Rights Reserved. Designed & Published on Google by Gaurav Sinha • Purnia, Bihar</p>
     </footer>
 
-    <!-- Three.js Real 3D WebGL Library -->
+    <!-- Three.js Realistic 3D WebGL Library -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
     <!-- AOS Animation Library JS -->
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
@@ -719,11 +852,11 @@
         }, { passive: true });
 
         // ==========================================
-        // REAL 3D WEBGL SCENE (THREE.JS GOLD STUDIO)
+        // REALISTIC 3D WEBGL SCENE (THREE.JS + LIGHTS)
         // ==========================================
         const container = document.getElementById('three-canvas-container');
         const scene = new THREE.Scene();
-        const camera = new THREE.PerspectiveCamera(60, window.innerWidth / window.innerHeight, 0.1, 1000);
+        const camera = new THREE.PerspectiveCamera(58, window.innerWidth / window.innerHeight, 0.1, 1000);
         camera.position.z = window.innerWidth < 600 ? 32 : 28;
 
         const renderer = new THREE.WebGLRenderer({ alpha: true, antialias: true });
@@ -731,17 +864,63 @@
         renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
         container.appendChild(renderer.domElement);
 
-        const knotGeo = new THREE.TorusKnotGeometry(7.2, 1.7, 110, 16);
-        const knotMat = new THREE.MeshBasicMaterial({
+        // Realistic Studio Lighting for 3D Shaded Shapes
+        const ambientLight = new THREE.AmbientLight(0xfff3c4, 0.75);
+        scene.add(ambientLight);
+
+        const goldPointLight = new THREE.PointLight(0xfde047, 2.2, 80);
+        goldPointLight.position.set(14, 16, 20);
+        scene.add(goldPointLight);
+
+        const warmRimLight = new THREE.PointLight(0xd4af37, 1.5, 70);
+        warmRimLight.position.set(-16, -12, 12);
+        scene.add(warmRimLight);
+
+        // 1. Realistic Metallic 3D Gold Torus Knot
+        const knotGeo = new THREE.TorusKnotGeometry(6.8, 1.45, 130, 20);
+        const knotMat = new THREE.MeshStandardMaterial({
             color: 0xd4af37,
-            wireframe: true,
+            metalness: 0.78,
+            roughness: 0.24,
+            wireframe: false,
             transparent: true,
-            opacity: 0.14
+            opacity: 0.22
         });
         const torusKnot = new THREE.Mesh(knotGeo, knotMat);
         scene.add(torusKnot);
 
-        const ringGeo = new THREE.TorusGeometry(12.5, 0.08, 16, 100);
+        // 2. Crisp Wireframe Overlay for Futuristic Depth
+        const wireGeo = new THREE.TorusKnotGeometry(6.95, 1.5, 90, 14);
+        const wireMat = new THREE.MeshBasicMaterial({
+            color: 0xfef08a,
+            wireframe: true,
+            transparent: true,
+            opacity: 0.08
+        });
+        const knotWire = new THREE.Mesh(wireGeo, wireMat);
+        scene.add(knotWire);
+
+        // 3. Floating 3D Gold Octahedron Crystals
+        const crystalGeo = new THREE.OctahedronGeometry(1.15, 0);
+        const crystalMat = new THREE.MeshStandardMaterial({
+            color: 0xfde047,
+            metalness: 0.85,
+            roughness: 0.18,
+            transparent: true,
+            opacity: 0.35
+        });
+
+        const crystalA = new THREE.Mesh(crystalGeo, crystalMat);
+        crystalA.position.set(-11, 7, -4);
+        scene.add(crystalA);
+
+        const crystalB = new THREE.Mesh(crystalGeo, crystalMat);
+        crystalB.position.set(11.5, -6, -3);
+        crystalB.scale.setScalar(0.85);
+        scene.add(crystalB);
+
+        // 4. Dual 3D Orbital Rings
+        const ringGeo = new THREE.TorusGeometry(12.5, 0.07, 16, 100);
         const ringMat = new THREE.MeshBasicMaterial({
             color: 0xfde047,
             transparent: true,
@@ -751,16 +930,7 @@
         orbitalRing.rotation.x = Math.PI / 3;
         scene.add(orbitalRing);
 
-        const outerRingGeo = new THREE.TorusGeometry(16, 0.04, 12, 100);
-        const outerRingMat = new THREE.MeshBasicMaterial({
-            color: 0xd4af37,
-            transparent: true,
-            opacity: 0.14
-        });
-        const outerRing = new THREE.Mesh(outerRingGeo, outerRingMat);
-        outerRing.rotation.y = Math.PI / 4;
-        scene.add(outerRing);
-
+        // 5. 3D Floating Gold Dust Particles
         const particlesGeo = new THREE.BufferGeometry();
         const particleCount = window.innerWidth < 600 ? 150 : 320;
         const posArray = new Float32Array(particleCount * 3);
@@ -805,11 +975,16 @@
             torusKnot.rotation.y += 0.004;
             torusKnot.position.y = -(scrollY * 0.003);
 
+            knotWire.rotation.copy(torusKnot.rotation);
+            knotWire.position.copy(torusKnot.position);
+
+            crystalA.rotation.x += 0.008;
+            crystalA.rotation.y += 0.01;
+            crystalB.rotation.x -= 0.007;
+            crystalB.rotation.z += 0.009;
+
             orbitalRing.rotation.z += 0.003;
             orbitalRing.rotation.y += 0.002;
-
-            outerRing.rotation.x -= 0.002;
-            outerRing.rotation.z -= 0.0015;
 
             particleMesh.rotation.y += 0.0008;
             particleMesh.rotation.x = scrollY * 0.0004;
@@ -849,18 +1024,48 @@
         const videoModal = document.getElementById('video-modal');
         const modalVideo = document.getElementById('modal-video');
         const modalTitle = document.getElementById('modal-title');
+        const videoNetNotice = document.getElementById('video-net-notice');
+
+        function showVideoNetNotice() {
+            if (videoNetNotice) {
+                videoNetNotice.classList.remove('hidden');
+                videoNetNotice.classList.add('flex');
+            }
+        }
+
+        function hideVideoNetNotice() {
+            if (videoNetNotice) {
+                videoNetNotice.classList.add('hidden');
+                videoNetNotice.classList.remove('flex');
+            }
+        }
 
         function openVideoPopup(videoSrc, titleText) {
-            modalVideo.src = videoSrc;
+            hideVideoNetNotice();
             modalTitle.textContent = titleText;
             videoModal.classList.remove('hidden');
             videoModal.classList.add('flex');
-            modalVideo.play();
+
+            if (!navigator.onLine) {
+                showVideoNetNotice();
+                return;
+            }
+
+            modalVideo.src = videoSrc;
+            modalVideo.load();
+            const playPromise = modalVideo.play();
+            if (playPromise !== undefined) {
+                playPromise.catch(() => {
+                    showVideoNetNotice();
+                });
+            }
         }
 
         function closeVideoPopup() {
             modalVideo.pause();
-            modalVideo.src = "";
+            modalVideo.removeAttribute('src');
+            modalVideo.load();
+            hideVideoNetNotice();
             videoModal.classList.remove('flex');
             videoModal.classList.add('hidden');
         }
@@ -921,6 +1126,7 @@
             });
         }
 
+        // Sliders with Slower, Comfortable Scroll Timing (6000ms = 6 seconds)
         const sliders = [
             { trackId: 'slider-track-1', containerId: 'slider-container-1', current: 0 },
             { trackId: 'slider-track-2', containerId: 'slider-container-2', current: 0 },
@@ -934,7 +1140,7 @@
             setInterval(() => {
                 slider.current = (slider.current + 1) % total;
                 if(track) track.style.transform = `translateX(-${slider.current * 100}%)`;
-            }, 3500 + (index * 200));
+            }, 6000 + (index * 400));
         });
 
         function nextSlide(sliderNum) {
